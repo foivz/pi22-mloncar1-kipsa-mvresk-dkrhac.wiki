@@ -4,7 +4,7 @@
 
 Nakon sastanka odlučili smo se da ćemo koristiti djelomično inkrementalni model razvoja softvera. Djelomično inkrementalni model razvoja softvera je kombinacija inkrementalnog i vodopadnog modela razvoja. Glavni razlog za odabir ovog modela bila je mogućnost kombinacije između sekvencijalnog odvijanja aktivnosti i mogućnosti izmjene one aktivnosti za koju se ukaže potreba za promjenom. Kad smo krenuli s izradom projekta nismo bili potpuno sigurni u izgled same aplikacije ,pa će promjene u toku razvoja biti nužne . Neke aktivnosti ostati će  nepromijenjene . To je bio glavni razlog za odabir ove metode razvoja. Glavne faze projekta su planiranje , analiziranje i specifikacija zahtjeva , konceptualno i logičko modeliranja , fizičko modeliranje i izrada softvera, testiranje te primjena i isporuka. Odlučili smo da ćemo aktivnosti planiranja, analize i specifikacija zahtjeva i isporuka i primjena će se izvoditi korištenjem vodopadne metode. To znači da na aktivnost konceptualno i logičko modeliranje ne možemo ići sve dok ne obavimo aktivnosti planiranje i analizu i specificiranje zahtjeva. Važno je da dobro isplaniramo i analiziramo zahtjeve kako bi izbjegli ponavljajuće aktivnosti. Aktivnosti Konceptualno i logičko modeliranje , fizičko modeliranje i izrada , te testiranje ćemo napraviti korištenjem iterativne metode. To znači da ćemo napraviti prvu verziju koju ćemo onda tijekom izrade projekta modificirati ako će biti potrebno. Korištenjem ovog modela razvoja pokušat ćemo smanjiti mogućnost pogreške. 
 
-![Projektni plan](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Projektni%20plan.png)
+
 ***
 
 ## Terminski plan projekta
@@ -15,7 +15,7 @@ Za izradu terminskog plana projekta koristili smo program Microsoft Project Prof
 
 U nastavku ćemo prikazati detaljni prikaz faza projekta i pripadajućih aktivnosti . Za svaku fazu će biti prikazano vrijeme početka i završetka , ljudski resursi  i vremensko trajanje tih faza i aktivnosti . Za prikaz tih podataka koristit ćemo već ranije spomenuti Microsoft Project. 
 
-[Projektni plan](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Projektni%20plan.png)
+![Projektni plan](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Projektni%20plan.png)
 ***
 
 Na temelju prethodnih podataka generirali smo sljedeći gantogram .

@@ -14,8 +14,9 @@ Za izradu terminskog plana projekta koristili smo program Microsoft Project Prof
 
  
 
-U nastavku ćemo prikazati detaljni prikaz faza projekta i pripadajućih aktivnosti . Za svaku fazu će biti prikazano vrijeme početka i završetka , ljudski resursi  i vremensko trajanje tih faza i aktivnosti i troškovi po fazi aktivnosti. Za prikaz tih podataka koristit ćemo već ranije spomenuti Microsoft Project. 
+U nastavku ćemo prikazati detaljni prikaz faza projekta i pripadajućih aktivnosti . Za svaku fazu će biti prikazano vrijeme početka i završetka , ljudski resursi  i vremensko trajanje tih faza i aktivnosti . Za prikaz tih podataka koristit ćemo već ranije spomenuti Microsoft Project. 
 
+[Projektni plan](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Projektni%20plan.png)
 ***
 
 ## Proračun projekta

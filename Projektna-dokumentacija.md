@@ -20,6 +20,9 @@ U nastavku ćemo prikazati detaljni prikaz faza projekta i pripadajućih aktivno
 
 Na temelju prethodnih podataka generirali smo sljedeći gantogram .
 
+![Gantogram](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/gant.png)
+
+***
 
 ## Proračun projekta
 

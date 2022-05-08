@@ -39,3 +39,8 @@ Aplikacija je predviđena za 4. grupe korisnika. To su : vlasnik , administrator
 **Zaposlenik** - može naručivati proizvode od dobavljača , planirati radno vrijeme , pregledati sva pića u ponudi , kreirati obavijesti  te čitati recenzije 
 
 **Korisnik**- ima mogućnost kreiranja recenzija , pregleda pića u ponudi 
+
+## 1.2.3 Ograničenja
+Kao i svugdje u životu moramo poštovati određene zakone koji bi bili ograničenja na našu aplikaciju. Neki od tih zakona su GDPR odredbe koja regluira obradu osobnih podataka i slobodno kretanje takvih podataka. Moramo osigurati kako bi na pravilan način zaštitili pojedinca, informirati ga u vezi obrade njihovih podataka, biti transparetni u našem korištenju njihovih podataka.
+Također je tu i zakon o fiskalizaciji koji nam govri kako mora izgledati postupak fisksalizacije u prometu gotovinom, ko su sve obvezni fislalizacije, sam sadržaj računa za provedu fiskalizacjie, vođenje evidencije, provedbom postupka fiskalizacije, plaćanja između obeveznika fiskalizacije.
+Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograničenja prema kojima moramo daljne modelirati našu aplikaciju.

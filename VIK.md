@@ -43,5 +43,5 @@ Draw.io -za izradu potrebnih dijagrama
 Microsoft Word - za pisanje dokumentacije
 
 ## Sadržaj
+[1.Projektna dokumentacija](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/wiki/Projektna-dokumentacija)
 
-2. Tehnička dokumentacija

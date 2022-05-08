@@ -18,6 +18,9 @@ U nastavku ćemo prikazati detaljni prikaz faza projekta i pripadajućih aktivno
 [Projektni plan](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Projektni%20plan.png)
 ***
 
+Na temelju prethodnih podataka generirali smo sljedeći gantogram .
+
+
 ## Proračun projekta
 
 Za izračun cijene koštanja projekta koristili smo isto Microsoft Project. Pretpostavili smo da je cijena rada po satu 55 kuna po članu tima. S tom pretpostavkom dobili smo da je cijena projekta (njegovog razvoja). 

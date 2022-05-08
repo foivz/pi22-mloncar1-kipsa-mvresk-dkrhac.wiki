@@ -58,7 +58,7 @@ F07 | Raspored rada |Obavijesti i mogućnost kreiranja rasporeda rada.|
 F08 | Statistika |Prikaz količine prodanih proizvoda .| 
 F09 | Odjava i Postavke |Odjava s aplikacije i podešavanje postavki(odabir pozadine , fonta i veličine slova)|
 
-# 1.4 NEFUNKCIONALNI ZAHTJEVI
+# 1.4 Nefunkcionalni zahtjevi
 **Performanse **- aplikacija mora brzo reagirati / odgovoriti na zahtjeve svojih korisnika pod radnim opterećenjem
 procesuiranje podataka velikom brzinom tokom same obrade
 **Skalabilnost **- mora zadovoljiti performanse i ispunjavati zahtjeve izvedbe tokom samog radnog opterećenja, pa i u slučaju kod povećanja broja korisnika

@@ -26,5 +26,5 @@ Iz gore navedene slike vidimo da su ukupni troškovi radnih resursa jednak 60400
 
 ## Ponuda
 
-
+[Primjer ponude](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Ponuda.pdf)
 

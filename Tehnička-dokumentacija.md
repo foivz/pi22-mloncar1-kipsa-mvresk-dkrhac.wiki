@@ -46,3 +46,4 @@ Također je tu i zakon o fiskalizaciji koji nam govri kako mora izgledati postup
 Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograničenja prema kojima moramo daljne modelirati našu aplikaciju.
 
 ## 1.3. Funkcionalni zahtjevi
+Oznaka | Naziv | Kratki opis |

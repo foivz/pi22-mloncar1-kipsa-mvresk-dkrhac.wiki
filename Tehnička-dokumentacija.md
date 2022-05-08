@@ -45,7 +45,7 @@ Kao i svugdje u životu moramo poštovati određene zakone koji bi bili ogranič
 Također je tu i zakon o fiskalizaciji koji nam govri kako mora izgledati postupak fisksalizacije u prometu gotovinom, ko su sve obvezni fislalizacije, sam sadržaj računa za provedu fiskalizacjie, vođenje evidencije, provedbom postupka fiskalizacije, plaćanja između obeveznika fiskalizacije.
 Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograničenja prema kojima moramo daljne modelirati našu aplikaciju.
 
-## 1.3. Funkcionalni zahtjevi
+# 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Kratki opis |
 ------ | ----- | ----------- |
 F01 | Registracija| Za pristup aplikaciji potrebnba je autentikacija korisnika .Da bi se mogao prijaviti prvo mora izraditi korisnički račun . Registracija je nužna kako bi mogao pristupiti aplikaciji. | 

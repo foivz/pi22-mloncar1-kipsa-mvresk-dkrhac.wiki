@@ -48,4 +48,12 @@ Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograni
 ## 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Kratki opis |
 ------ | ----- | ----------- |
-F01 | Početna|
+F01 | Registracija| Za pristup aplikaciji potrebnba je autentikacija korisnika .Da bi se mogao prijaviti prvo mora izraditi korisnički račun . Registracija je nužna kako bi mogao pristupiti aplikaciji. | 
+F02 | Login  | Nakon što se registrira korisnik se prijavljuje u aplikaciju korištenjem korisničkog imena i lozinke koju je definirao kod registracije. | 
+F03 | Cjenik-pregled pića u ponudi |forma u kojoj imamo pregled svih pića u ponudi i nekih osnovnih informacija o tom piću , mogućnost ažuriranja cijena i opisa proizvoda. Zatim možemo pregledati narudžbe za određeni proizvod od strane kupaca i dobavljača. Neke od tih funkcionalnosti će biti ograničene ovisno o ulozi kojom se prijavimo. | 
+F04 | Narudžbe |Prikaz svih narudžbi zaprimljenih od korisnika i prikaz svih narudžbi od dobavljača koje kafić mora obraditi. | 
+F05 | Obavijesti | Prikaz i mogućnost kreiranja obavijesti| 
+F06 | Recenzije i prijedlozi |Obavijesti i prijedlozi koje bi aplikacija primala od ljudi.| 
+F07 | Raspored rada |Obavijesti i mogućnost kreiranja rasporeda rada.| 
+F08 | Statistika |Prikaz količine prodanih proizvoda .| 
+F09 | Odjava i Postavke |Odjava s aplikacije i podešavanje postavki(odabir pozadine , fonta i veličine slova)|

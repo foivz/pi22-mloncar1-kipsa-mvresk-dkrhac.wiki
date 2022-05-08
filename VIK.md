@@ -41,3 +41,7 @@ Microsoft Visual Studio za izradu same aplikacije i povezivanje s bazom podataka
 MySQL Workbench - za izradu potrebnih baza podataka
 Draw.io -za izradu potrebnih dijagrama
 Microsoft Word - za pisanje dokumentacije
+
+## Sadržaj
+
+2. Tehnička dokumentacija

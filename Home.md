@@ -5,7 +5,7 @@
 
 VIK je projekt kojem je cilj objediniti sve funkcionalnosti koje su potrebne nekom kafiću kako bi maksimalno povećao kvalitetu usluge i profit vlasnika. Omogućuje interakciju između više ljudi ovisno o ulozi kojom se prijave u aplikaciju.
 
- # Članovi tima:
+ ###  Članovi tima:
 
  * Karlo Ipša
  * David Krhač

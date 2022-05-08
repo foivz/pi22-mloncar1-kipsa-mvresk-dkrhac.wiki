@@ -47,3 +47,5 @@ Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograni
 
 ## 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Kratki opis |
+------ | ----- | ----------- |
+F01 | Početna|

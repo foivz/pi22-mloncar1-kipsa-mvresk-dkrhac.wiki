@@ -1,0 +1,41 @@
+### 1.1 Uvod
+
+## 1.1.1 Svrha 
+
+Ovaj dokument je namijenjen za članove projektnog tima koji su zaduženi za izradu aplikacije i provjeru njezina funkcioniranja. Osim za članove ova dokumentacija je namijenjena za kupce aplikacije. Ovaj dokument će sadržati sve bitne informacije koje su neophodne za korištenje i razumijevanje same aplikacije. Bit će objašnjeni svi funkcionalni i nefunkcionalni zahtjevi , detaljnije će biti specificirana i prikazana svaka funkcionalnost.  
+
+## 1.1.2 Opseg 
+
+Softver će prvenstveno biti namijenjen za kafiće . Osnovne funkcionalnosti koje će obuhvaćati bit će pregled pića u ponudi , naručivanje pića od strane kupaca i zaposlenika od dobavljača  , imat će mogućnost pregleda svih narudžbi , obavijesti  i recenzija koje pišu posjetitelji kafića te pregled statistike. Naziv softvera će biti  VIK. VIK će zapravo biti novi softver kojim ćemo pokušati objediniti sve osnovne funkcionalnosti koje su potrebne nekom kafiću kako bi mogao normalno funkcionirati. Osnovna ideja je da se poveća zarada kafića i rješenje nekih problema s kojima  posjetitelji kafića nisu zadovoljni. Vlasnici kafića mogu provjeravati statistiku prodaje određenog pića i prema toj statistici mogu naruči određeni proizvod. Recenzije korisnika i njihovi prijedlozi mogu dovesti do otklanjanja nekih nedostataka i time dovesti do povećanja prometa. Osim toga naručivanje proizvoda bi se vršilo preko aplikacije što bi dovelo do uštede vremena , a znamo da je vrijeme novac. 
+
+ 
+
+## 1.1.3 Definicije , akronimi ,skraćenice 
+
+VIK – naziv softvera (aplikacije) 
+
+DBMS- sustav za upravljanje bazom podataka 
+
+## 1.1.4 Struktura dokumenta 
+
+Nakon uvodnog dijela koji je obrađen do ovog dijela slijedi općeniti opis proizvoda .Koji će biti obuhvaćen od točke 1.2 pa do točke 1.3. Od točke 1.3 pa do točke 1.4  bit će obuhvaćeni detaljni prikaz funkcionalnih zahtjeva , a nakon toga u sljedećem poglavlju ćemo obraditi nefunkcionalne zahtjeve . Kad završimo s nefunkcionalnim zahtjevima krećemo na dizajn sustava. U tom dijelu ćemo detaljno obraditi svaku funkcionalnost korištenjem dinamičkih i statičkih dijagrama. Prikazati ćemo ERA model i dati primjer testnih podataka. Na kraju ćemo objasniti kako podesiti okolinu i pripremiti softver za rad. 
+
+***
+
+### 1.2  Općeniti opis
+
+## 1.2.1 Perspektiva proizvoda 
+
+Softver je osmišljen da radi neovisno o drugim sustavima. Osnovna ideja prilikom osmišljavanja sustava je bila njegova neovisnost o drugim sustavima kako bi krajnji troškovi za kupca bili čim manji i kako bi sve potrebne funkcionalnosti bile objedinjene unutar jednog mjesta. Koristi samo jedan vanjski sustav. Taj sustav je DBMS. U njemu su sadržani svi podaci vezani uz proizvode (opis, naziv , izgled ,cijena..) 
+
+## 1.2.2 Karakteristike korisnika 
+
+Aplikacija je predviđena za 4. grupe korisnika. To su : vlasnik , administrator, zaposlenik , korisnik( osoba koja koristi usluge koje nudi kafić). 
+
+**Vlasnik**- ima najveće ovlasti , ima pristup svim dijelovima aplikacije .Mijenja cijenu , upravlja narudžbama i ostalim dijelovima aplikacije. 
+
+**Administrator** - zadužen je za funkcionalnost aplikacije , ima pristup svim dijelovima aplikacije ali nema sve ovlasti (  ne može mijenjati cijenu proizvoda , ne može promijeniti  narudžbe) 
+
+**Zaposlenik** - može naručivati proizvode od dobavljača , planirati radno vrijeme , pregledati sva pića u ponudi , kreirati obavijesti  te čitati recenzije 
+
+**Korisnik**- ima mogućnost kreiranja recenzija , pregleda pića u ponudi 

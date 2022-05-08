@@ -1,4 +1,4 @@
-### 1.1 Uvod
+# 1.1 Uvod
 
 ## 1.1.1 Svrha 
 
@@ -22,7 +22,7 @@ Nakon uvodnog dijela koji je obrađen do ovog dijela slijedi općeniti opis proi
 
 ***
 
-### 1.2  Općeniti opis
+# 1.2  Općeniti opis
 
 ## 1.2.1 Perspektiva proizvoda 
 

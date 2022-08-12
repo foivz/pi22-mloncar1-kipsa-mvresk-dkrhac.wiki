@@ -29,14 +29,22 @@ Nakon uvodnog dijela koji je obrađen do ovog dijela slijedi općeniti opis proi
 Softver je osmišljen da radi neovisno o drugim sustavima. Osnovna ideja prilikom osmišljavanja sustava je bila njegova neovisnost o drugim sustavima kako bi krajnji troškovi za kupca bili čim manji i kako bi sve potrebne funkcionalnosti bile objedinjene unutar jednog mjesta. Koristi samo jedan vanjski sustav. Taj sustav je DBMS. U njemu su sadržani svi podaci vezani uz proizvode (opis, naziv , izgled ,cijena..) 
 
 ## 1.2.2 Funkcije proizvoda 
-**Registracija**- korisnik izrađuje korisnički račun kako bi mogao pristupiti aplikaciji
-**Prijava** -nakon izrade računa korisnik se prijavljuje pomoću korisničkog imena i lozinke koju je izradio kod registracije
+**Registracija**-Korisnik izrađuje korisnički račun kako bi mogao pristupiti aplikaciji
+
+**Prijava**-Nakon izrade računa korisnik se prijavljuje pomoću korisničkog imena i lozinke koju je izradio kod registracije
+
 **Pregled pića**-Korisnik ima dostupni popis svih pića, njihovog izgleda i kratkog opisa
+
 **Naruči**-Omogućuje korisnicima aplikacije naručivanje pića. Nakon što se popune sva polja i klikne na naruči, izvršava se narudžba
+
 **Pregled narudžbi**-Omogućuje zaposlenicima pregled svih narudžbi (onih koje su još u tijeku i onih koje su izvršene).Osim toga neka narudžba se može staviti u izvršene
+
 **Pregled dobavljača**-Zaposlenici imaju prikaz svih dobavljača i ponudu proizvoda dobavljača te prema potrebi mogu naručiti neki proizvod od tih dobavljača
+
 **Raspored rad**-Zaposlenici imaju pristup rasporedu rada te prema potrebi mogu poslati zahtjev da se on promijeni
+
 **Statistika**-Zaposlenicima prikazuje neke statističke podatke o prodaji nekog pića u određenom danu u tjednu , koje se piće prodavalo najviše nekom razdoblju i koje je piće najisplativije ovisno o njegovoj cijeni i prodaji
+
 **Recenzije **-Korisnik daje ocjenu ovisno o zadovoljstvu s pruženom uslugom
 
 ## 1.2.3 Karakteristike korisnika 

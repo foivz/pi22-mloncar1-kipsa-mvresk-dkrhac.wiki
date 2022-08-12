@@ -45,7 +45,7 @@ Softver je osmišljen da radi neovisno o drugim sustavima. Osnovna ideja priliko
 
 **Statistika**-Zaposlenicima prikazuje neke statističke podatke o prodaji nekog pića u određenom danu u tjednu , koje se piće prodavalo najviše nekom razdoblju i koje je piće najisplativije ovisno o njegovoj cijeni i prodaji
 
-**Recenzije **-Korisnik daje ocjenu ovisno o zadovoljstvu s pruženom uslugom
+**Recenzije**-Korisnik daje ocjenu ovisno o zadovoljstvu s pruženom uslugom
 
 ## 1.2.3 Karakteristike korisnika 
 

@@ -6,7 +6,7 @@ Ovaj dokument je namijenjen za članove projektnog tima koji su zaduženi za izr
 
 ## 1.1.2 Opseg 
 
-Softver će prvenstveno biti namijenjen za kafiće . Osnovne funkcionalnosti koje će obuhvaćati bit će pregled pića u ponudi , naručivanje pića od strane kupaca i zaposlenika od dobavljača  , imat će mogućnost pregleda svih narudžbi , obavijesti  i recenzija koje pišu posjetitelji kafića te pregled statistike. Naziv softvera će biti  VIK. VIK će zapravo biti novi softver kojim ćemo pokušati objediniti sve osnovne funkcionalnosti koje su potrebne nekom kafiću kako bi mogao normalno funkcionirati. Osnovna ideja je da se poveća zarada kafića i rješenje nekih problema s kojima  posjetitelji kafića nisu zadovoljni. Vlasnici kafića mogu provjeravati statistiku prodaje određenog pića i prema toj statistici mogu naruči određeni proizvod. Recenzije korisnika i njihovi prijedlozi mogu dovesti do otklanjanja nekih nedostataka i time dovesti do povećanja prometa. Osim toga naručivanje proizvoda bi se vršilo preko aplikacije što bi dovelo do uštede vremena , a znamo da je vrijeme novac. 
+Softver će prvenstveno biti namijenjen za kafiće . Osnovne funkcionalnosti koje će obuhvaćati bit će pregled pića u ponudi , naručivanje pića od strane kupaca i zaposlenika od dobavljača  , imat će mogućnost pregleda svih narudžbi i dobavljača , pregled  recenzija koje pišu posjetitelji kafića te pregled statistike , kreiranje i pregled rasporeda rada. Naziv softvera će biti  VIK. VIK će zapravo biti novi softver kojim ćemo pokušati objediniti sve osnovne funkcionalnosti koje su potrebne nekom kafiću kako bi mogao normalno funkcionirati. Osnovna ideja je da se poveća zarada kafića i rješenje nekih problema s kojima  posjetitelji kafića nisu zadovoljni. Vlasnici kafića mogu provjeravati statistiku prodaje određenog pića i prema toj statistici mogu naruči određeni proizvod. Recenzije korisnika i njihovi prijedlozi mogu dovesti do otklanjanja nekih nedostataka i time dovesti do povećanja prometa. Osim toga naručivanje proizvoda bi se vršilo preko aplikacije što bi dovelo do uštede vremena , a znamo da je vrijeme novac. 
 
  
 
@@ -36,19 +36,19 @@ Aplikacija je predviđena za 4. grupe korisnika. To su : vlasnik , administrator
 
 **Administrator** - zadužen je za funkcionalnost aplikacije , ima pristup svim dijelovima aplikacije ali nema sve ovlasti (  ne može mijenjati cijenu proizvoda , ne može promijeniti  narudžbe) 
 
-**Zaposlenik** - može naručivati proizvode od dobavljača , planirati radno vrijeme , pregledati sva pića u ponudi , kreirati obavijesti  te čitati recenzije 
+**Zaposlenik** - može naručivati proizvode od dobavljača , planirati radno vrijeme , pregledati sva pića u ponudi , čitati recenzije i potvrditi kada je neka narudžba izvršena
 
-**Korisnik**- ima mogućnost kreiranja recenzija , pregleda pića u ponudi 
+**Korisnik**- ima mogućnost kreiranja recenzija , pregleda pića u ponudi i naručivanja pića
 
 ## 1.2.3 Ograničenja
-Kao i svugdje u životu moramo poštovati određene zakone koji bi bili ograničenja na našu aplikaciju. Neki od tih zakona su GDPR odredbe koja regluira obradu osobnih podataka i slobodno kretanje takvih podataka. Moramo osigurati kako bi na pravilan način zaštitili pojedinca, informirati ga u vezi obrade njihovih podataka, biti transparetni u našem korištenju njihovih podataka.
+Kao i svugdje u životu moramo poštovati određene zakone koji bi bili ograničenja na našu aplikaciju. Neki od tih zakona su GDPR odredbe koja regulira obradu osobnih podataka i slobodno kretanje takvih podataka. Moramo osigurati kako bi na pravilan način zaštitili pojedinca, informirati ga u vezi obrade njihovih podataka, biti transparetni u našem korištenju njihovih podataka.
 Također je tu i zakon o fiskalizaciji koji nam govri kako mora izgledati postupak fisksalizacije u prometu gotovinom, ko su sve obvezni fislalizacije, sam sadržaj računa za provedu fiskalizacjie, vođenje evidencije, provedbom postupka fiskalizacije, plaćanja između obeveznika fiskalizacije.
 Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograničenja prema kojima moramo daljne modelirati našu aplikaciju.
 
 # 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Kratki opis |
 ------ | ----- | ----------- |
-F01 | Registracija| Za pristup aplikaciji potrebnba je autentikacija korisnika .Da bi se mogao prijaviti prvo mora izraditi korisnički račun . Registracija je nužna kako bi mogao pristupiti aplikaciji. | Marko Vresk
+F01 | Registracija| Za pristup aplikaciji potrebna je autentifikacija korisnika .Da bi se mogao prijaviti prvo mora izraditi korisnički račun . Registracija je nužna kako bi mogao pristupiti aplikaciji. | Marko Vresk
 F02 | Login  | Nakon što se registrira korisnik se prijavljuje u aplikaciju korištenjem korisničkog imena i lozinke koju je definirao kod registracije. | Marko Vresk
 F03 | Cjenik-pregled pića u ponudi |forma u kojoj imamo pregled svih pića u ponudi i nekih osnovnih informacija o tom piću , mogućnost ažuriranja cijena i opisa proizvoda. Zatim možemo pregledati narudžbe za određeni proizvod od strane kupaca i dobavljača. Neke od tih funkcionalnosti će biti ograničene ovisno o ulozi kojom se prijavimo. | Marko Vresk
 F04 | Pregled Narudžbi |Prikaz svih narudžbi zaprimljenih od korisnika i prikaz svih narudžbi od dobavljača koje kafić mora obraditi i koje su već obrađene. | David Krhač

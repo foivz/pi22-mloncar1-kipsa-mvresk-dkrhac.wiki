@@ -60,10 +60,8 @@ Aplikacija je predviđena za 4. grupe korisnika. To su : vlasnik , administrator
 **Korisnik**- ima mogućnost kreiranja recenzija , pregleda pića u ponudi i naručivanja pića
 
 ## 1.2.4 Ograničenja
-Kao i svugdje u životu moramo poštovati određene zakone koji bi bili ograničenja na našu aplikaciju. Neki od tih zakona su GDPR odredbe koja regulira obradu osobnih podataka i slobodno kretanje takvih podataka. Moramo osigurati kako bi na pravilan način zaštitili pojedinca, informirati ga u vezi obrade njihovih podataka, biti transparetni u našem korištenju njihovih podataka.
-Također je tu i zakon o fiskalizaciji koji nam govri kako mora izgledati postupak fisksalizacije u prometu gotovinom, ko su sve obvezni fislalizacije, sam sadržaj računa za provedu fiskalizacjie, vođenje evidencije, provedbom postupka fiskalizacije, plaćanja između obeveznika fiskalizacije.
-Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograničenja prema kojima moramo daljne modelirati našu aplikaciju.
 
+Aplikacija radi u skladu s GDPR odredbama kojima se regulira obrada osobnih podatka i njihova dostupnost. Aplikacija štiti podatke o pojedincima i njihova obrada se vodi na transparentni način. Aplikacija ne dopušta pristup podacima korisnika neovlaštenim osobama i na taj način sprečava mogućnost krađe podataka. Drugi važan zakon na koji treba obratiti pažnju je onaj o fiskalizaciji. Sve transakcije koje izvodi neko poduzeće koje koristi aplikaciju mora biti u skladu s zakonom o fiskalizaciji i za svaku transakciju se obavezno izdaje račun koji se šalje na mail .
 # 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Kratki opis |
 ------ | ----- | ----------- |

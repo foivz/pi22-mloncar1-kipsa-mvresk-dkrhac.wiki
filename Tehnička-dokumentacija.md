@@ -28,7 +28,18 @@ Nakon uvodnog dijela koji je obrađen do ovog dijela slijedi općeniti opis proi
 
 Softver je osmišljen da radi neovisno o drugim sustavima. Osnovna ideja prilikom osmišljavanja sustava je bila njegova neovisnost o drugim sustavima kako bi krajnji troškovi za kupca bili čim manji i kako bi sve potrebne funkcionalnosti bile objedinjene unutar jednog mjesta. Koristi samo jedan vanjski sustav. Taj sustav je DBMS. U njemu su sadržani svi podaci vezani uz proizvode (opis, naziv , izgled ,cijena..) 
 
-## 1.2.2 Karakteristike korisnika 
+## 1.2.2 Funkcije proizvoda 
+**Registracija**-Korisnik izrađuje korisnički račun kako bi mogao pristupiti aplikaciji.
+**Prijava**-Nakon izrade računa korisnik se prijavljuje pomoću korisničkog imena i lozinke koju je izradio kod registracije
+**Pregled pića**-Korisnik ima dostupni popis svih pića, njihovog izgleda i kratkog opisa.
+**Naruči**-Omogućuje korisnicima aplikacije naručivanje pića. Nakon što se popune sva polja i klikne na naruči, izvršava se narudžba.
+**Pregled narudžbi**-Omogućuje zaposlenicima pregled svih narudžbi (onih koje su još u tijeku i onih koje su izvršene).Osim toga neka narudžba se može staviti u izvršene.
+**Pregled dobavljača**-Zaposlenici imaju prikaz svih dobavljača i ponudu proizvoda dobavljača te prema potrebi mogu naručiti neki proizvod od tih dobavljača.
+**Raspored rad**-Zaposlenici imaju pristup rasporedu rada te prema potrebi mogu poslati zahtjev da se on promijeni.
+**Statistika**-Zaposlenicima prikazuje neke statističke podatke o prodaji nekog pića u određenom danu u tjednu , koje se piće prodavalo najviše nekom razdoblju i koje je piće najisplativije ovisno o njegovoj cijeni i prodaji.
+**Recenzije **-Korisnik daje ocjenu ovisno o zadovoljstvu s pruženom uslugom.
+
+## 1.2.3 Karakteristike korisnika 
 
 Aplikacija je predviđena za 4. grupe korisnika. To su : vlasnik , administrator, zaposlenik , korisnik( osoba koja koristi usluge koje nudi kafić). 
 
@@ -40,7 +51,7 @@ Aplikacija je predviđena za 4. grupe korisnika. To su : vlasnik , administrator
 
 **Korisnik**- ima mogućnost kreiranja recenzija , pregleda pića u ponudi i naručivanja pića
 
-## 1.2.3 Ograničenja
+## 1.2.4 Ograničenja
 Kao i svugdje u životu moramo poštovati određene zakone koji bi bili ograničenja na našu aplikaciju. Neki od tih zakona su GDPR odredbe koja regulira obradu osobnih podataka i slobodno kretanje takvih podataka. Moramo osigurati kako bi na pravilan način zaštitili pojedinca, informirati ga u vezi obrade njihovih podataka, biti transparetni u našem korištenju njihovih podataka.
 Također je tu i zakon o fiskalizaciji koji nam govri kako mora izgledati postupak fisksalizacije u prometu gotovinom, ko su sve obvezni fislalizacije, sam sadržaj računa za provedu fiskalizacjie, vođenje evidencije, provedbom postupka fiskalizacije, plaćanja između obeveznika fiskalizacije.
 Ti zakoni uz ostale zakone u samom prometovanju kafića predstavlaju neka ograničenja prema kojima moramo daljne modelirati našu aplikaciju.

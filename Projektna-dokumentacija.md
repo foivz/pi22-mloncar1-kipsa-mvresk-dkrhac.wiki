@@ -15,12 +15,12 @@ Za izradu terminskog plana projekta koristili smo program Microsoft Project Prof
 
 U nastavku ćemo prikazati detaljni prikaz faza projekta i pripadajućih aktivnosti . Za svaku fazu će biti prikazano vrijeme početka i završetka , ljudski resursi  i vremensko trajanje tih faza i aktivnosti . Za prikaz tih podataka koristit ćemo već ranije spomenuti Microsoft Project. 
 
-![Projektni plan](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Projektni%20plan.png)
+![Projektni plan](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Projektni%20plan-final.png)
 ***
 
 Na temelju prethodnih podataka generirali smo sljedeći gantogram .
 
-![Gantogram](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/gant.png)
+![Gantogram](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Gant-%20final.png)
 
 ***
 
@@ -28,11 +28,11 @@ Na temelju prethodnih podataka generirali smo sljedeći gantogram .
 
 Za izračun cijene koštanja projekta koristili smo isto Microsoft Project. Pretpostavili smo da je cijena rada po satu 55 kuna po članu tima. S tom pretpostavkom dobili smo da je cijena projekta (njegovog razvoja). 
 
-![Troškovi](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/Tro%C5%A1kovi.png)
+![Troškovi](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Tro%C5%A1kovi-final.png)
 
 Iz gore navedene slike vidimo da su ukupni troškovi radnih resursa jednak 60400 kuna.  Uz troškove radnih resursa u obzir moramo uzeti i ostale troškove. U te ostale troškove ubrajamo PDV , električnu energiju i knjigovodstvene troškove i maržu. Troškovi električne energije po mjesecu iznose oko 700 kuna. Predviđeno vrijeme trajanja projekta izrade softvera iznosi 4 mjeseca, pa su troškovi za el. Struju jednaki 2900 kuna. Knjigovodstveni troškovi iznose 2700 kuna. Marža iznosi 15000 kuna. Zbrajanjem tih vrijednosti dolazimo do ukupne bruto cijene koštanja projekta od 81000 kuna. Ako na to dodamo stopu oporezivanja od 25% dobivamo cijenu softvera od 101250 kuna. 
 
-![Grafovi](https://github.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/blob/master/Documentation/graf.png)
+![Grafovi](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Tro%C5%A1kovi-final.png)
 
 Iz slike je vidljiva opterećenost svakog člana tima , te trošak po svakom članu tima
 

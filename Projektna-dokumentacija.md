@@ -9,7 +9,7 @@ Nakon sastanka odlučili smo se da ćemo koristiti djelomično inkrementalni mod
 
 ## Terminski plan projekta
 
-Za izradu terminskog plana projekta koristili smo program Microsoft Project Professional. S izradom projekta počeli smo 26. ožujka 2022. Godine. Planirani završetak projekta je 12. rujan 2022. godine. Ljudski resursi  su članovi tima Karlo Ipša , Marko Vresk i David Krhač. Osim ljudskih resursa potrebni su nam i materijalni resursi. Materijalni resursi za izvođenje projekta su 3 računala, Internet veza i dodatni materijali za izradu projekta . Sastanak tima se održava online korištenjem platforme  Discord. Sastanak se održava jedanput u dva tjedna , osim u nekim iznimnim slučajevima kao što su rokovi koje trebamo ispoštovati .Planirano vrijeme izvođenja projektu po tjednu iznosi 4-8 sati po članu tima ovisno o fazi projekta i mogućim problemima s kojim se susrećemo tijekom implementacije. 
+Za izradu terminskog plana projekta koristili smo program Microsoft Project Professional. S izradom projekta počeli smo 26. ožujka 2022. Godine. Planirani završetak projekta je 14. rujan 2022. godine. Ljudski resursi  su članovi tima Karlo Ipša , Marko Vresk i David Krhač. Osim ljudskih resursa potrebni su nam i materijalni resursi. Materijalni resursi za izvođenje projekta su 3 računala, Internet veza i dodatni materijali za izradu projekta . Sastanak tima se održava online korištenjem platforme Discord. Sastanak se održava jedanput u dva tjedna , osim u nekim iznimnim slučajevima kao što su rokovi koje trebamo ispoštovati .Planirano vrijeme izvođenja projektu po tjednu iznosi 4-8 sati po članu tima ovisno o fazi projekta i mogućim problemima s kojim se susrećemo tijekom implementacije. 
 
  
 

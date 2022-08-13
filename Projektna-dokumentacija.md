@@ -9,7 +9,7 @@ Nakon sastanka odlučili smo se da ćemo koristiti djelomično inkrementalni mod
 
 ## Terminski plan projekta
 
-Za izradu terminskog plana projekta koristili smo program Microsoft Project Professional. S izradom projekta počeli smo 26. ožujka 2022. Godine. Planirani završetak projekta je 12. lipanj 2022. godine. Ljudski resursi  su članovi tima Karlo Ipša , Marko Vresk i David Krhač. Osim ljudskih resursa potrebni su nam i materijalni resursi. Materijalni resursi za izvođenje projekta su 3 računala, Internet veza i dodatni materijali za izradu projekta . Sastanak tima se održava online korištenjem platforme  Discord. Sastanak se održava jedanput u dva tjedna , osim u nekim iznimnim slučajevima kao što su rokovi koje trebamo ispoštovati .Planirano vrijeme izvođenja projektu po tjednu iznosi 4-8 sati po članu tima ovisno o fazi projekta i mogućim problemima s kojim se susrećemo tijekom implementacije. 
+Za izradu terminskog plana projekta koristili smo program Microsoft Project Professional. S izradom projekta počeli smo 26. ožujka 2022. Godine. Planirani završetak projekta je 12. rujan 2022. godine. Ljudski resursi  su članovi tima Karlo Ipša , Marko Vresk i David Krhač. Osim ljudskih resursa potrebni su nam i materijalni resursi. Materijalni resursi za izvođenje projekta su 3 računala, Internet veza i dodatni materijali za izradu projekta . Sastanak tima se održava online korištenjem platforme  Discord. Sastanak se održava jedanput u dva tjedna , osim u nekim iznimnim slučajevima kao što su rokovi koje trebamo ispoštovati .Planirano vrijeme izvođenja projektu po tjednu iznosi 4-8 sati po članu tima ovisno o fazi projekta i mogućim problemima s kojim se susrećemo tijekom implementacije. 
 
  
 
@@ -30,7 +30,7 @@ Za izračun cijene koštanja projekta koristili smo isto Microsoft Project. Pret
 
 ![Troškovi](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Tro%C5%A1kovi-final.png)
 
-Iz gore navedene slike vidimo da su ukupni troškovi radnih resursa jednak 60400 kuna.  Uz troškove radnih resursa u obzir moramo uzeti i ostale troškove. U te ostale troškove ubrajamo PDV , električnu energiju i knjigovodstvene troškove i maržu. Troškovi električne energije po mjesecu iznose oko 700 kuna. Predviđeno vrijeme trajanja projekta izrade softvera iznosi 4 mjeseca, pa su troškovi za el. Struju jednaki 2900 kuna. Knjigovodstveni troškovi iznose 2700 kuna. Marža iznosi 15000 kuna. Zbrajanjem tih vrijednosti dolazimo do ukupne bruto cijene koštanja projekta od 81000 kuna. Ako na to dodamo stopu oporezivanja od 25% dobivamo cijenu softvera od 101250 kuna. 
+Iz gore navedene slike vidimo da su ukupni troškovi radnih resursa jednak 65850 kuna.  Uz troškove radnih resursa u obzir moramo uzeti i ostale troškove. U te ostale troškove ubrajamo PDV , električnu energiju i knjigovodstvene troškove i maržu. Troškovi električne energije po mjesecu iznose oko 700 kuna. Predviđeno vrijeme trajanja projekta izrade softvera iznosi 4 mjeseca, pa su troškovi za el. Struju jednaki 2900 kuna. Knjigovodstveni troškovi iznose 2700 kuna. Marža iznosi 15000 kuna. Zbrajanjem tih vrijednosti dolazimo do ukupne bruto cijene koštanja projekta od 81000 kuna. Ako na to dodamo stopu oporezivanja od 25% dobivamo cijenu softvera od 101250 kuna. 
 
 ![Grafovi](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Grafovi%20optere%C4%87enja%20i%20tro%C5%A1kova-final.png)
 

@@ -79,6 +79,7 @@ F10 | Raspored rada |Mogućnost kreiranja rasporeda rada. Baza podataka sa svim 
 # 1.4 Nefunkcionalni zahtjevi
 **Performanse**- aplikacija mora brzo reagirati / odgovoriti na zahtjeve svojih korisnika pod radnim opterećenjem
 procesuiranje podataka velikom brzinom tokom same obrade
+
 **Skalabilnost**- mora zadovoljiti performanse i ispunjavati zahtjeve izvedbe tokom samog radnog opterećenja, pa i u slučaju kod povećanja broja korisnika
 
 **Dostupnost**- usluge same aplikacije će biti dostupne svojim korisnicima 0-24h, 7 dana u tjednu.

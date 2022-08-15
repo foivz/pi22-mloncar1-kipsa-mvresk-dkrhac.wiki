@@ -95,5 +95,6 @@ Lokalizacija - aplikacija će biti prilagođena hrvatskom jeziku, hrvatskom zako
 također trebala bi se implementirati pomoć korisnicima u obliku dialoškog okvira koja bi sadržavala dodatne upute o formi na kojoj se korisnik trenutno nalazi.
 
 # 1.5 Skice zaslona
+2 Dizajn softverskog sustava
 
 

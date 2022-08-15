@@ -65,15 +65,16 @@ Aplikacija radi u skladu s GDPR odredbama kojima se regulira obrada osobnih poda
 # 1.3. Funkcionalni zahtjevi
 Oznaka | Naziv | Kratki opis |
 ------ | ----- | ----------- |
-F01 | Registracija| Za pristup aplikaciji potrebna je autentifikacija korisnika .Da bi se mogao prijaviti prvo mora izraditi korisnički račun . Registracija je nužna kako bi mogao pristupiti aplikaciji. | Marko Vresk
-F02 | Login  | Nakon što se registrira korisnik se prijavljuje u aplikaciju korištenjem korisničkog imena i lozinke koju je definirao kod registracije. | Marko Vresk
-F03 | Cjenik-pregled pića u ponudi |forma u kojoj imamo pregled svih pića u ponudi i nekih osnovnih informacija o tom piću , mogućnost ažuriranja cijena i opisa proizvoda. Zatim možemo pregledati narudžbe za određeni proizvod od strane kupaca i dobavljača. Neke od tih funkcionalnosti će biti ograničene ovisno o ulozi kojom se prijavimo. | Marko Vresk
-F04 | Pregled Narudžbi |Prikaz svih narudžbi zaprimljenih od korisnika i prikaz svih narudžbi od dobavljača koje kafić mora obraditi i koje su već obrađene. | David Krhač
-F05 | Dobavljači | Prikaz i mogućnost pretraživanja dobavljača po različitim kriterijjima.| David Krhač
-F06 | Recenzije i prijedlozi |Obavijesti i prijedlozi koje bi aplikacija primala od ljudi.| David Krha
-F07 | Mogućnost naručivanja (Naruči) |Korisniku se omogućuje naručivanje pića , pri tome korisnik mora odabrati količinu i koje piće želi.| Karlo Ipša
-F08 | Statistika |Prikaz količine prodanih proizvoda u nekom razdoblju .| Karlo Ipša
-F09 | Raspored rada |Obavijesti i mogućnost kreiranja rasporeda rada.| Karlo Ipša
+F01 | Registracija| Za pristup aplikacija potrebna je registracija kako bi se korisnik aplikacije autentificirao. Kod registracije potrebno je navesti ime , prezime, e-mail adresu, adresu , kontakt broj ,korisničko ime i lozinku. Sljedeći korak nakon registracije je prijava. | Marko Vresk
+F02 | Login  | Nakon što se registrira korisnik se prijavljuje u aplikaciju korištenjem korisničkog imena i lozinke koju je definirao kod registracije. Ukoliko je korisnik zaboravio lozinku , klikom na zaboravljena lozinka dobiva novu lozinku na mail kojeg je naveo kod registracije. | Marko Vresk
+F03 | Početna stranica |Nakon prijave ovo je početna stranica koja predstavlja izbornik. Osim izbornika sadrži zadnjih nekoliko recenzija i gumb za odjavu. S početne stranice možemo ići (klikom na odgovarajući naziv iz izbornika) na pregled pića, naruči, pregled narudžbi i dobavljača, raspored rada, recenzije i statistike. Neke od tih opcija će biti onemogućene ovisno o pravima koje ima prijavljeni korisnik.  | Marko Vresk
+F04 | Pregled pića u ponudi |Ovdje možemo saznati neke osnovne informacije o piću i njegovom izgledu. Možemo pretraživati bazu pića prema određenim kriterijima. Prijavom kao vlasnik ili zaposlenik možemo dodavati nova pića u ponudu, izbaciti pića iz ponude ili ažurirati informacije o pićima. | Marko Vresk
+F05 | Pregled Narudžbi |Prikaz svih narudžbi zaprimljenih od korisnika i prikaz svih narudžbi od dobavljača koje kafić mora obraditi i koje su već obrađene. | David Krhač
+F06 | Dobavljači | Prikaz i mogućnost pretraživanja dobavljača po različitim kriterijjima.| David Krhač
+F07 | Recenzije i prijedlozi |Obavijesti i prijedlozi koje bi aplikacija primala od ljudi.| David Krha
+F08 | Mogućnost naručivanja (Naruči) |Korisniku se omogućuje naručivanje pića , pri tome korisnik mora odabrati količinu i koje piće želi.| Karlo Ipša
+F09 | Statistika |Prikaz količine prodanih proizvoda u nekom razdoblju .| Karlo Ipša
+F10 | Raspored rada |Obavijesti i mogućnost kreiranja rasporeda rada.| Karlo Ipša
 
 # 1.4 Nefunkcionalni zahtjevi
 **Performanse**- aplikacija mora brzo reagirati / odgovoriti na zahtjeve svojih korisnika pod radnim opterećenjem

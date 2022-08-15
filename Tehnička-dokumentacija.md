@@ -94,4 +94,6 @@ Lokalizacija - aplikacija će biti prilagođena hrvatskom jeziku, hrvatskom zako
 **Dizajn**- dizajn korisničkog sučelja mora biti user-friendly kako bi svojim korisnicima omogućio čim lakše snalaženje i učenje rada aplikacije.
 također trebala bi se implementirati pomoć korisnicima u obliku dialoškog okvira koja bi sadržavala dodatne upute o formi na kojoj se korisnik trenutno nalazi.
 
+# 1.5 Skice zaslona
+
 

@@ -116,13 +116,13 @@ Prikazati ćemo slučajeva korištenja aplikacije za zaposlenika. Zaposlenik ima
 
 ## 2.1.4 Korištenje aplikacije kao vlasnik
 
-Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika.
+Prikazati ćemo slučajeva korištenja aplikacije za vlasnika. Vlasnik ima 8 mogućih slučajeva korištenja. Kao i prethodni korisnici ima prijavu kod koje se vrši ispravnost unesenih podataka. Ima mogućnost pregleda pića, pretraživanja pića prema određenim kriterijima i prikaz detaljnog opisa za pojedino piće. Treći slučaj korištenja je naručivanje pića. Kod naručivanja pića ima mogućnost preuzimanja računa, pregleda baze podataka naručenih pića, plaćanje karticom i  brisanje narudžbi. Zatim slijedi pregled dobavljača kod kojeg može saznati sve informacije o dobavljačima i  pretraživati ih prema određenim kriterijima. Također ima pristup bazi podataka pića koja su naručena od dobavljača. Kod pregleda narudžbi ima uvid u sve narudžbe koje su u tijeku i koje su obavljene te ih može sortirati. Također može naručiti pića od dobavljača . Kad je neka narudžba ispunjena može tu narudžbu prebaciti u bazu podataka izvršenih narudžbi. Može kreirati raspored rada , ima uvid u sve rasporede rada i ima mogućnost slanja maila administratoru ukoliko treba korigirati neki raspored rada. Kao i prethodni korisnici ima mogućnost pregleda recenzija , kreiranja , brisanja i ažuriranja svojih recenzija. Slučaj korištenja koji je namijenjen samo za njega je pregled statistike. Ovdje može pretraživati statistiku po raznim kriterijima i ima mogućnost grafičkog prikaza prodaje pića u tjednu , mjesecu ili prikaz prodaje grupe proizvoda u nekom razdoblju.
 
 ![Use case vlasnik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Vlanik-use%20case%20diagram.png)
 
 ## 2.1.5 Korištenje aplikacije kao administrator
 
-Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika.
+Prikazati ćemo slučajeva korištenja aplikacije za administratora
 
 ![Use case administrator](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20administrator.png
 )

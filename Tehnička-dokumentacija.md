@@ -103,14 +103,26 @@ Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika. 
 ![Use case neregistrirani korisnik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case-neregistrirani%20korisnik.jpg.png)
 
 ## 2.1.2 Korištenje aplikacije kao registrirani korisnik
+
+Prikazati ćemo slučajeva korištenja aplikacije za registriranog korisnika. Registrirani korisnik ima 4 slučaja korištenja. Prvi slučaj korištenja je prijava. Kod prijave se vrši provjera ispravnosti unesenih podataka. Ukoliko su podaci ispravni korisniku se omogućava pristup aplikaciji. Sljedeći slučaj korištenja je pregled ponude pića. Korisnik može pronaći detaljne informacije o svakom piću i može pretraživati bazu podataka pića prema raznim kriterijima. Treći slučaj korištenja je naručivanje pića. Kod ovog slučaja moguća je kupnja pića i odabir načina plaćanja. Nakon kupnje se izdaje račun. Registrirani korisnik ima mogućnost pregleda narudžbi i brisanje nekih narudžbi koje nisu već konačne. Posljednji slučaj korištenja je pregled recenzija. Korisnik može kreirati recenzije i obrisati ili ažurirati svoje prethodne recenzije .
+
 ![Use case registrirani korisnik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use-case%20registrirani%20korisnik.png)
 
 ## 2.1.3 Korištenje aplikacije kao zaposlenik
+
+Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika.
+
 ![Use case zaposlenik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20zaposlenik.png)
 
 ## 2.1.4 Korištenje aplikacije kao vlasnik
+
+Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika.
+
 ![Use case vlasnik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Vlanik-use%20case%20diagram.png)
 
 ## 2.1.5 Korištenje aplikacije kao administrator
+
+Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika.
+
 ![Use case administrator](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20administrator.png
 )

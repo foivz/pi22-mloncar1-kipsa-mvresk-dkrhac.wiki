@@ -98,6 +98,6 @@ također trebala bi se implementirati pomoć korisnicima u obliku dialoškog okv
 
 ## 2.1.1 Korištenje aplikacije kao neregistrirani korisnik
 
-Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika. Neregistrirani korisnik nema pristup aplikaciji. Da bi mogao pristupiti aplikaciji treba se registrirati.
+Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika. Neregistrirani korisnik nema pristup aplikaciji. Da bi mogao pristupiti aplikaciji treba se registrirati. Iz svega navedenog možemo zaključiti da neregistrirani korisnik ima dva slučaja korištenja ,a to su registracija ili izlazak iz aplikacije.
 
 

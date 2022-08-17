@@ -100,4 +100,6 @@ također trebala bi se implementirati pomoć korisnicima u obliku dialoškog okv
 
 Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika. Neregistrirani korisnik nema pristup aplikaciji. Da bi mogao pristupiti aplikaciji treba se registrirati. Iz svega navedenog možemo zaključiti da neregistrirani korisnik ima dva slučaja korištenja ,a to su registracija ili izlazak iz aplikacije.
 
+![Use case neregistrirani korisnik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case-neregistrirani%20korisnik.jpg.png)
 
+## 2.1.2 Korištenje aplikacije kao registrirani korisnik

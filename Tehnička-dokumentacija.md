@@ -106,7 +106,7 @@ Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika. 
 ![Use case registrirani korisnik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use-case%20registrirani%20korisnik.png)
 
 ## 2.1.3 Korištenje aplikacije kao zaposlenik
-![Use case zaposlenik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/zaposlenik%20use%20case.png)
+![Use case zaposlenik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20zaposlenik.png)
 
 ## 2.1.4 Korištenje aplikacije kao vlasnik
 ![Use case vlasnik](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Vlanik-use%20case%20diagram.png)

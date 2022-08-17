@@ -53,7 +53,7 @@ Aplikacija je predviđena za 4. grupe korisnika. To su : vlasnik , administrator
 
 **Vlasnik**- ima najveće ovlasti , ima pristup svim dijelovima aplikacije .Mijenja cijenu , upravlja narudžbama i ostalim dijelovima aplikacije. 
 
-**Administrator** - zadužen je za funkcionalnost aplikacije , ima pristup svim dijelovima aplikacije ali nema sve ovlasti (  ne može mijenjati cijenu proizvoda , ne može promijeniti  narudžbe) 
+**Administrator** - zadužen je za funkcionalnost aplikacije , ima pristup svim dijelovima aplikacije osim statistici.
 
 **Zaposlenik** - može naručivati proizvode od dobavljača , planirati radno vrijeme , pregledati sva pića u ponudi , čitati recenzije i potvrditi kada je neka narudžba izvršena
 
@@ -68,7 +68,7 @@ Oznaka | Naziv | Kratki opis |
 F01 | Registracija| Za pristup aplikacija potrebna je registracija kako bi se korisnik aplikacije autentificirao. Kod registracije potrebno je navesti ime , prezime, e-mail adresu, adresu , kontakt broj ,korisničko ime i lozinku. Sljedeći korak nakon registracije je prijava. | Marko Vresk
 F02 | Login  | Nakon što se registrira korisnik se prijavljuje u aplikaciju korištenjem korisničkog imena i lozinke koju je definirao kod registracije. Ukoliko je korisnik zaboravio lozinku , klikom na zaboravljena lozinka dobiva novu lozinku na mail kojeg je naveo kod registracije. | Marko Vresk
 F03 | Početna stranica |Nakon prijave ovo je početna stranica koja predstavlja izbornik. Osim izbornika sadrži zadnjih nekoliko recenzija i gumb za odjavu. S početne stranice možemo ići (klikom na odgovarajući naziv iz izbornika) na pregled pića, naruči, pregled narudžbi i dobavljača, raspored rada, recenzije i statistike. Neke od tih opcija će biti onemogućene ovisno o pravima koje ima prijavljeni korisnik.  | Marko Vresk
-F04 | Pregled pića u ponudi |Ovdje možemo saznati neke osnovne informacije o piću i njegovom izgledu. Možemo pretraživati bazu pića prema određenim kriterijima. Prijavom kao vlasnik ili zaposlenik možemo dodavati nova pića u ponudu, izbaciti pića iz ponude ili ažurirati informacije o pićima. | Marko Vresk
+F04 | Pregled pića u ponudi |Ovdje možemo saznati neke osnovne informacije o piću i njegovom izgledu. Možemo pretraživati bazu pića prema određenim kriterijima. Prijavom kao administrator možemo dodavati nova pića u ponudu, izbaciti pića iz ponude ili ažurirati informacije o pićima. | Marko Vresk
 F05 | Pregled Narudžbi |Mogućnost odabira dobavljača i pića iz baze podataka. Na temelju tog odabira prikazuju se sve narudžbe koje su izvršene i čije izvođenje je u tijeku pri tome se te narudžbe prikazuju odvojeno za dobavljače i narudžbe koje su naručili korisnici. Te narudžbe se mogu sortirati prema datumu. Ovdje također postoji mogućnost naručivanja pića od dobavljača klikom na gumb naruči gdje se onda otvara nova forma gdje se specificiraju  informacije o količini i vrsti proizvoda. Također zaposlenici nakon što obave dostavu imaju mogućnost izdavanja računa i prebacivanja narudžbe iz faze u tijeku u izvršene narudžbe. Ona pića kojih nema dovoljno označena su drugom bojom i to je znak da ih je potrebno naručiti od dobavljača. | David Krhač
 F06 | Dobavljači | Mogućnost pretraživanja dobavljača po različitim kriterijima. Prikaz svih dobavljača i osnovnih informacija o tim dobavljačima zajedno s slikom. Također imamo mogućnost za prikaz baze podataka sa svim pićima koje nude ti dobavljači i baze podataka za sve narudžbe koje su u izvedbi s tim dobavljačima. Ova mogućnost je namijenjena za zaposlenike i vlasnike. | David Krhač
 F07 | Recenzije i prijedlozi |Mogućnost kreiranja , brisanja ili ažuriranja recenzije. Svaki korisnik će imati mogućnost pregleda svojih recenzija i davanje ocijene za neku izvršenu uslugu u skali od 1 do 5 ovisno o tome koliko je zadovoljan pruženom uslugom. Recenzije će biti vidljive na početnoj stranici aplikacije.| David Krha
@@ -94,8 +94,10 @@ Lokalizacija - aplikacija će biti prilagođena hrvatskom jeziku, hrvatskom zako
 **Dizajn**- dizajn korisničkog sučelja mora biti user-friendly kako bi svojim korisnicima omogućio čim lakše snalaženje i učenje rada aplikacije.
 također trebala bi se implementirati pomoć korisnicima u obliku dialoškog okvira koja bi sadržavala dodatne upute o formi na kojoj se korisnik trenutno nalazi.
 
-# 1.5 Skice zaslona
-
 #2.Dizajn softverskog sustava
+
+## 2.1.1 Korištenje aplikacije kao neregistrirani korisnik
+
+Prikazati ćemo slučajeva korištenja aplikacije za neregistriranog korisnika. Neregistrirani korisnik nema pristup aplikaciji. Da bi mogao pristupiti aplikaciji treba se registrirati.
 
 

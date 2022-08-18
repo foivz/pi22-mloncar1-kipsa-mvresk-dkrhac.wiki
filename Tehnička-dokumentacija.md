@@ -173,16 +173,25 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 ## 2.2.5 Poslovna pravila i preduvjeti 
 
 Korisnik nema izrađeni korisnički račun i nije prijavljen u sustav
+
 Provjera unesenih podataka je uspješno provedena
 
 ## 2.2.6 Rezultirajuća stanja
 
 Korisnik dobiva  korisnički račun i može pristupiti dijelovima aplikacije
+
 Dodaje se u bazu podataka korisnika
 
 ## 2.2.7 Podatkovni skup
 
-## 2.2.8 Poruke u apliakciji
+
+## 2.2.8 Poruke u aplikaciji
+
+1. Ukoliko su unesena i ponovljena lozinka različite korisnik dobiva poruku " Lozinka i ponovljena lozinka nisu identične !".
+
+2. Ukoliko korisnik zaboravi staviti @ u e-mail adresu dobiva poruku " Neispravni e-mail!"
+
+3. Ukoliko korisnik unese nepostojeći grad dobiva poruku " Upisali ste nepostojeći grad!"
 
 ## 2.2.9 Ekrani
 

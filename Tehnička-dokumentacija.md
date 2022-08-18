@@ -131,11 +131,24 @@ Prikazati ćemo slučajeva korištenja aplikacije za administratora. Administrat
 ***
 # 2.2 Detaljna specifikacija registracije (Marko Vresk)
 
+U ovom dijelu biti će detaljno objašnjena registracija . Uz neke osnovne informacije registraciju ćemo prikazati pomoću dijagrama i modela podataka te ćemo detaljno objasniti scenarij korištenja sa svim  pravilima i iznimkama.
+
 ## 2.2.1 Naziv:
+
+Registracija
 
 ## 2.2.2 Opis
 
+Registraciju može aktivirati korisnik koji nema napravljeni korisnički račun. Nakon što korisnik napravi registraciju može se prijaviti u aplikaciju i omogućen mu je pristup dijelovima aplikacije ovisno o ulozi s kojom se prijavio.
+
 ## 2.2.3 Scenarij
+
+1. Prilikom pokretanja aplikacije korisnik klikne na registriraj se
+2. Klikom na registriraj se pokazuje se forma za registraciju
+3. Korisnik popunjava tu formu
+4. Nakon što je ispunio formu klikne na gumb registriraj se
+5. Sustav vrši provjeru ispravnosti svih unesenih podataka
+6. Sustav dodaje korisnika u listu registriranih korisnika ,ako je provjera uspješna , u suprotnom korisnik mora ponoviti prijavu
 
 ### 2.2.3.1 Iznimke
 

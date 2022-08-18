@@ -125,8 +125,8 @@ Prikazati ćemo slučajeva korištenja aplikacije za vlasnika. Vlasnik ima 8 mog
 Prikazati ćemo slučajeva korištenja aplikacije za administratora. Administrator ima mogućnost kontrole i dodavanja ,brisanja ili ažuriranja dijelova aplikacije i ima 7 slučaja korištenja. Prvi slučaj korištenja je prijava . Kao i kod prethodnih slučajeva vrši se provjera ispravnosti unesenih podataka. zatim slijedi  pregled pića. Ovdje ima sve mogućnosti kao i ostali korisnici. Osim tih osnovnih funkcija ima mogućnost dodavanja novog pića , brisanja ili ažuriranja informacija o nekom piću. Naručivanje pića je jednako kao i kod prethodnih korisnika , odnosno može kupiti piće , pregledati svoje narudžbe , odabrati način plaćanja i pri tome mu se izdaje račun. Pregled dobavljača mu omogućuje pretraživanje svih dobavljača , detaljne informacije o dobavljačima ,ali i dodavanje, brisanje i ažuriranje baze podataka dobavljača. Pregled narudžbi mu omogućava uvid u sve narudžbe koje su u tijeku i koje su izvršene  te ima mogućnost dodavanja narudžbi u izvršene i naručivanje od dobavljača. Pretposljednji slučaj korištenja je pregled rasporeda rada. Može kreirati , obrisati li ažurirati raspored rada , odgovoriti na mail s zahtjevom za promjenu rasporeda rada. Također može pregledati recenzije , obrisati sve recenzije , kreirati recenzije ili ih ažurirati.
 ***
 
-
 ![Use case administrator](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20administrator.png
 )
 
 ***
+# 2.2 Detaljna specifikacija registracije (Marko Vresk)

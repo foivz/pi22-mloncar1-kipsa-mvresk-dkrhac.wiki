@@ -167,7 +167,7 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ### 2.2.3.2.2 Dijagram aktivnosti
 
-![Dijagram aktivnosti](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20registracija.png)
+![Dijagram aktivnosti](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti-registracija.png)
 
 ### 2.2.3.2.2 Dijagram slijeda
 

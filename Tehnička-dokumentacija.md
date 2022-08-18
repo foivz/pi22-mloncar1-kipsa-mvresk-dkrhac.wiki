@@ -130,3 +130,33 @@ Prikazati ćemo slučajeva korištenja aplikacije za administratora. Administrat
 
 ***
 # 2.2 Detaljna specifikacija registracije (Marko Vresk)
+
+## 2.2.1 Naziv:
+
+## 2.2.2 Opis
+
+## 2.2.3 Scenarij
+
+### 2.2.3.1 Iznimke
+
+### 2.2.3.2 Dijagrami
+
+## 2.2.4 Model podataka
+
+## 2.2.5 Poslovna pravila
+
+## 2.2.6 Preduvjeti
+
+## 2.2.7 Rezultirajuća stanja
+
+## 2.2.8 Podatkovni skup
+
+## 2.2.9 Poruke u apliakciji
+
+## 2.2.10 Ekrani
+
+
+
+
+
+

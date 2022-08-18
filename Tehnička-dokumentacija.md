@@ -152,21 +152,39 @@ Registraciju može aktivirati korisnik koji nema napravljeni korisnički račun.
 
 ### 2.2.3.1 Iznimke
 
+1.Ukoliko se ponovljena lozinka ne podudara s lozinkom. U tom slučaju korisnik dobiva poruku o ne podudaranju lozinki.
+2. Ukoliko korisnik kod e-mail adrese ne stavi @ dobiva poruku upozorenja
+3. Ukoliko korisnik ne unese nepostojeći grad i adresu dobiva poruku upozorenja
+
 ### 2.2.3.2 Dijagrami
+
+Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat ćemo kako se odvija komunikacija između korisnika i aplikacije , odnosno koje sve metode i svojstva mora imati aplikacija da  bi se prijava odvila bez pogrešaka.
+
+### 2.2.3.2.1 Dijagram slučajeva korištenja
+
+### 2.2.3.2.2 Dijagram aktivnosti
+
+### 2.2.3.2.2 Dijagram slijeda
+
+### 2.2.3.2.2 Dijagram klasa
 
 ## 2.2.4 Model podataka
 
-## 2.2.5 Poslovna pravila
+## 2.2.5 Poslovna pravila i preduvjeti 
 
-## 2.2.6 Preduvjeti
+Korisnik nema izrađeni korisnički račun i nije prijavljen u sustav
+Provjera unesenih podataka je uspješno provedena
 
-## 2.2.7 Rezultirajuća stanja
+## 2.2.6 Rezultirajuća stanja
 
-## 2.2.8 Podatkovni skup
+Korisnik dobiva  korisnički račun i može pristupiti dijelovima aplikacije
+Dodaje se u bazu podataka korisnika
 
-## 2.2.9 Poruke u apliakciji
+## 2.2.7 Podatkovni skup
 
-## 2.2.10 Ekrani
+## 2.2.8 Poruke u apliakciji
+
+## 2.2.9 Ekrani
 
 
 

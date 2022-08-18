@@ -184,6 +184,19 @@ Dodaje se u bazu podataka korisnika
 
 ## 2.2.7 Podatkovni skup
 
+Atribut | Tip podataka | Obavezni podatak |
+------ | ----- | ----------- |
+Ime | string | da | 
+Prezime | string | da | 
+E-mail | string | da | 
+Broj_Mobitela | string | da | 
+Adresa | string | da | 
+Spol | bool | da | 
+Korisničko_Ime | string | da | 
+Lozinka | string | da | 
+Ponovljena_Lozinka | string | da | 
+
+
 
 ## 2.2.8 Poruke u aplikaciji
 

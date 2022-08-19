@@ -398,7 +398,33 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 ### 2.5.3.1 Iznimke
 
+### Registrirani korisnik
+
+1.Ukoliko korisnik klikne na ažuriraj, obriši ili dodaj dobiva odgovarajuću poruku.
+
+2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku upozorenja.
+
+### Vlasnik ili zaposlenik
+
+1.Ukoliko korisnik klikne na obriši ili dodaj dobiva odgovarajuću poruku.
+
+2.Ukoliko korisnik kod ažuriranja podataka o piću ostavi neko obavezno polje prazno dobiva poruku upozorenja.
+
+3.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku upozorenja.
+
+4.Ukoliko korisnik ažurira  piće koje već postoji (promijeni u naziv koji već postoji) dobiva poruku upozorenja
+
+### Administrator
+
+1.Ukoliko korisnik kod ažuriranja¸ ili dodavanja podataka o piću ostavi neko obavezno polje prazno dobiva poruku upozorenja.
+
+2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku upozorenja.
+
+3.Ukoliko korisnik unese ili ažurira piće koje već postoji dobiva poruku upozorenja.
+
 ### 2.5.3.2 Dijagrami
+
+Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat ćemo kako se odvija komunikacija između korisnika i aplikacije , odnosno koje sve metode i svojstva mora imati aplikacija da  bi se prijava odvila bez pogrešaka.
 
 ### 2.5.3.2.1 Dijagram slučajeva korištenja
 
@@ -412,11 +438,53 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 ## 2.5.5 Poslovna pravila i Preduvjeti
 
+Korisnik mora biti prijavljen kao administrator da bi mogao ažurirati, dodavati i brisati pića
+
+Korisnik mora biti prijavljen kao vlasnik ili zaposlenik da bi mogao ažurirati pića
+
+Korisnik ne može pretraživati piće koje ne postoji u bazi pića
+
+Korisnik ne može ažurirati , niti dodati novo piće koje ima isti naziv i ostale podatke kao i piće koje se nalazi već u bazi 
+
 ## 2.5.6 Rezultirajuća stanja
+
+Informiranje o piću , njegovom izgledu i cijeni
+
+Mogućnost dodavanja novih pića , njihovog ažuriranja ili brisanja
+
+Pretraživanje prema različitim kriterijima
 
 ## 2.5.7 Podatkovni skup
 
-## 2.5.8 Poruke u apliakciji
+Atribut | Tip podataka | Obavezni podatak |
+------ | ----- | ----------- |
+Korisničko_Ime | string | da | 
+Lozinka | string | da | 
+
+### Registrirani korisnik
+
+1.Ukoliko korisnik klikne na ažuriraj, obriši ili dodaj dobiva poruku "Nemate ovlasti da izvršite ove operacije!.
+
+2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku "Ne postoji piće s navedenim karakteristikama ili nazivom!".
+
+### Vlasnik ili zaposlenik
+
+1.Ukoliko korisnik klikne na obriši ili dodaj dobiva  poruku "Nemate ovlasti da izvršite ove operacije!".
+
+2.Ukoliko korisnik kod ažuriranja podataka o piću ostavi neko obavezno polje prazno dobiva poruku "Niste popunili sva obavezna polja!".
+
+3.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku "Ne postoji piće s navedenim karakteristikama ili nazivom!".
+
+4.Ukoliko korisnik ažurira  piće koje već postoji (promijeni u naziv koji već postoji) dobiva poruku upozorenja "Piće s ovim karakteristikama i nazivom već postoji!".
+
+### Administrator
+
+1.Ukoliko korisnik kod ažuriranja¸ ili dodavanja podataka o piću ostavi neko obavezno polje prazno dobiva poruku "Niste popunili sva obavezna polja!".
+
+2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku "Ne postoji piće s navedenim karakteristikama ili nazivom!".
+
+3.Ukoliko korisnik unese ili ažurira piće koje već postoji dobiva poruku "Piće s ovim karakteristikama i nazivom već postoji!".
+
 
 ## 2.5.9 Ekrani
 

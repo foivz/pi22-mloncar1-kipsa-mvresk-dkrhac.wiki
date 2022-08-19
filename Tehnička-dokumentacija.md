@@ -169,9 +169,9 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ![Dijagram aktivnosti](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti-registracija.png)
 
-### 2.2.3.2.2 Dijagram slijeda
+### 2.2.3.2.3 Dijagram slijeda
 
-### 2.2.3.2.2 Dijagram klasa
+### 2.2.3.2.4 Dijagram klasa
 
 ## 2.2.4 Model podataka
 
@@ -243,9 +243,9 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ### 2.3.3.2.2 Dijagram aktivnosti
 
-### 2.3.3.2.2 Dijagram slijeda
+### 2.3.3.2.3 Dijagram slijeda
 
-### 2.3.3.2.2 Dijagram klasa
+### 2.3.3.2.4 Dijagram klasa
 
 ## 2.3.4 Model podataka
 
@@ -274,10 +274,71 @@ Lozinka | string | da |
 
 2.Ukoliko korisnik unese lozinku koja ne odgovara korisničkom imenu dobiva poruku " Unesena lozinka ne odgovara korisničkom imenu"
 
-
 ## 2.3.9 Ekrani
 
+# 2.4 Detaljna specifikacija početne stranice (Marko Vresk)
 
+## 2.4.1 Naziv:
+
+## 2.4.2 Opis
+
+## 2.4.3 Scenarij
+
+### 2.4.3.1 Iznimke
+
+### 2.4.3.2 Dijagrami
+
+### 2.4.3.2.1 Dijagram slučajeva korištenja
+
+### 2.4.3.2.2 Dijagram aktivnosti
+
+### 2.4.3.2.3 Dijagram slijeda
+
+### 2.4.3.2.4 Dijagram klasa
+
+## 2.4.4 Model podataka
+
+## 2.4.5 Poslovna pravila i Preduvjeti
+
+## 2.4.6 Rezultirajuća stanja
+
+## 2.4.7 Podatkovni skup
+
+## 2.4.8 Poruke u aplikaciji
+
+## 2.4.9 Ekrani
+
+# 2.5 Detaljna specifikacija registracije (Marko Vresk)
+
+## 2.5.1 Naziv:
+
+## 2.5.2 Opis
+
+## 2.5.3 Scenarij
+
+### 2.5.3.1 Iznimke
+
+### 2.5.3.2 Dijagrami
+
+### 2.5.3.2.1 Dijagram slučajeva korištenja
+
+### 2.5.3.2.2 Dijagram aktivnosti
+
+### 2.5.3.2.3 Dijagram slijeda
+
+### 2.5.3.2.4 Dijagram klasa
+
+## 2.5.4 Model podataka
+
+## 2.5.5 Poslovna pravila i Preduvjeti
+
+## 2.5.6 Rezultirajuća stanja
+
+## 2.5.7 Podatkovni skup
+
+## 2.5.8 Poruke u apliakciji
+
+## 2.5.9 Ekrani
 
 
 

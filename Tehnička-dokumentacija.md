@@ -241,6 +241,9 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ### 2.3.3.2.1 Dijagram slučajeva korištenja
 
+![Use case prijava](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20administrator.png
+)
+
 ### 2.3.3.2.2 Dijagram aktivnosti
 
 ### 2.3.3.2.3 Dijagram slijeda

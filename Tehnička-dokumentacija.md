@@ -217,13 +217,27 @@ Ponovljena_Lozinka | string | da |
 
 ## 2.3.1 Naziv:
 
+Prijava
+
 ## 2.3.2 Opis
+
+Ovaj slučaj korištenja je namijenjen za sve korisnike koji su izradili korisnički račun kod registracije. Nakon što se korisnik uspješno prijavi , ima pristup različitim dijelovima aplikacije ovisno o ulozi koja mu je dodijeljena.
 
 ## 2.3.3 Scenarij
 
+1.Korisnik pristupa formi za prijavu
+2.Korisnik unosi podatke u formu za prijavu (korisničko ime i lozinku)
+3.Sustav provjerava ispravnost unesenih podataka
+4.Sustav omogućuje pristup aplikaciji ukoliko je prethodna provjera uspješno obavljena
+
 ### 2.3.3.1 Iznimke
 
+1.Ukoliko korisnik unese korisničko ime koje ne postoji u bazi podataka dobiva poruku pogreške
+2.Ukoliko korisnik unese lozinku koja ne odgovara unesenom korisničkom imenu dobiva poruku pogreške.
+
 ### 2.3.3.2 Dijagrami
+
+Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat ćemo kako se odvija komunikacija između korisnika i aplikacije , odnosno koje sve metode i svojstva mora imati aplikacija da  bi se prijava odvila bez pogrešaka.
 
 ### 2.3.3.2.1 Dijagram slučajeva korištenja
 
@@ -237,11 +251,29 @@ Ponovljena_Lozinka | string | da |
 
 ## 2.3.5 Poslovna pravila i Preduvjeti
 
+Korisnik ima izrađen korisnički račun ( obavio je registraciju).
+
+Korisnik nije prijavljen u sustav.
+
+Korisnik je unio ispravno korisničko ime i lozinku kod prijave.
+
 ## 2.3.6 Rezultirajuća stanja
+
+Nakon što se prijavi korisnik ima pristup dijelovima aplikacije ovisno o ulozi koja mu je dodijeljena.
 
 ## 2.3.7 Podatkovni skup
 
+Atribut | Tip podataka | Obavezni podatak |
+------ | ----- | ----------- |
+Korisničko_Ime | string | da | 
+Lozinka | string | da | 
+
 ## 2.3.8 Poruke u aplikaciji
+
+1.Ukoliko korisnik unese nepostojeće korisničko ime dobiva poruku "Korisnik s unesenim korisničkim imenom ne postoji !"
+
+2.Ukoliko korisnik unese lozinku koja ne odgovara korisničkom imenu dobiva poruku " Unesena lozinka ne odgovara korisničkom imenu"
+
 
 ## 2.3.9 Ekrani
 

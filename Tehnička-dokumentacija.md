@@ -213,6 +213,38 @@ Ponovljena_Lozinka | string | da |
 
 ## 2.2.9 Ekrani
 
+# 2.3 Detaljna specifikacija prijave (Marko Vresk)
+
+## 2.3.1 Naziv:
+
+## 2.3.2 Opis
+
+## 2.3.3 Scenarij
+
+### 2.3.3.1 Iznimke
+
+### 2.3.3.2 Dijagrami
+
+### 2.3.3.2.1 Dijagram slučajeva korištenja
+
+### 2.3.3.2.2 Dijagram aktivnosti
+
+### 2.3.3.2.2 Dijagram slijeda
+
+### 2.3.3.2.2 Dijagram klasa
+
+## 2.3.4 Model podataka
+
+## 2.3.5 Poslovna pravila i Preduvjeti
+
+## 2.3.6 Rezultirajuća stanja
+
+## 2.3.7 Podatkovni skup
+
+## 2.3.8 Poruke u aplikaciji
+
+## 2.3.9 Ekrani
+
 
 
 

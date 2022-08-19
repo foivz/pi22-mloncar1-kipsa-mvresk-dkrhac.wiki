@@ -322,14 +322,11 @@ Ovisno o ulozi s kojom je prijavljen ima pristup određenim dijelovima aplikacij
 
 Korisnik se preusmjerava na određenu funkcionalnost , ako za tu funkcionalnost ima pravo pristupa.
 
-## 2.4.7 Podatkovni skup
-
-## 2.4.8 Poruke u aplikaciji
+## 2.4.7 Poruke u aplikaciji
 
 1.Ukoliko korisnik želi pristupiti nekom dijelu aplikacije za koji nema dozvolu dobiva poruku " Nemate pravo pristupa ovom dijelu aplikacije jer nemate odgovarajuću ulogu!"
 
-
-## 2.4.9 Ekrani
+## 2.4.8 Ekrani
 
 # 2.5 Detaljna specifikacija pregleda pića (Marko Vresk)
 

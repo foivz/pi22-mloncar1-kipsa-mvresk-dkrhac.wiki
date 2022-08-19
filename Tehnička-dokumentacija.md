@@ -336,7 +336,65 @@ Pregled pića u ponudi
 
 ## 2.5.2 Opis
 
+Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u ponudi. Omogućeno je pretraživanje pića prema određenim kriterijima. Svako piće ima detaljan opis i sliku. Ako se prijavimo kao administrator imamo mogućnost dodavanja , brisanja i ažuriranja pića. Ako se prijavimo kao vlasnik ili zaposlenik imamo mogućnost ažuriranja pića , dok obični ( registrirani) korisnik ima samo mogućnost pretraživanja i pregleda osnovnih informacija o piću.
+
 ## 2.5.3 Scenarij
+
+### Registrirani korisnik
+
+1.Korisnik pristupa pregledu pića
+
+2.Korisnik odabire iz padajućeg izbornika kategoriju po kojoj želi prikazati podatke o piću
+
+3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis i sliku
+
+4,Korisnik može pretraživati neki određen naziv ili kliknuti na sljedeće piće u bazi pića 
+
+### Vlasnik ili zaposlenik
+
+1.Korisnik pristupa pregledu pića
+
+2.Korisnik odabire iz padajućeg izbornika kategoriju po kojoj želi prikazati podatke o piću
+
+3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis i sliku
+
+4,Korisnik može pretraživati neki određen naziv ili kliknuti na sljedeće piće u bazi pića 
+
+5.Korisnik odabire onaj redak u kojem se nalazi piće kojeg želi ažurirati
+
+6.Korisnik klikom na gumb ažuriraj pokreće novu formu
+
+7.Nova forma prikazuje sve informacije o piću koje se ažurira i korisnik ima mogućnost promijene informacija o tom piću
+
+8.Klikom na spremi nove informacije o tom piću se spremaju i korisnik može vidjeti spremljene promijene
+
+### Administrator
+
+1.Korisnik pristupa pregledu pića
+
+2.Korisnik odabire iz padajućeg izbornika kategoriju po kojoj želi prikazati podatke o piću
+
+3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis i sliku
+
+4,Korisnik može pretraživati neki određen naziv ili kliknuti na sljedeće piće u bazi pića 
+
+5.Korisnik odabire onaj redak u kojem se nalazi piće kojeg želi ažurirati
+
+6.Korisnik klikom na gumb ažuriraj pokreće novu formu
+
+7.Nova forma prikazuje sve informacije o piću koje se ažurira i korisnik ima mogućnost promijene informacija o tom piću
+
+8.Klikom na gumb spremi izmijenjene informacije se spremaju, a klikom na gumb odustani promijene se ne spremaju
+
+9.Korisnik klikom na gumb dodaj pokreće novu formu 
+
+10.U novu formu korisnik  unosi sve potrebne informacije o nekom piću 
+
+11.Klikom na gumb spremi izmijenjene informacije se spremaju, a klikom na gumb odustani promijene se ne spremaju
+
+12.Korisnik odabire onaj redak u kojem se nalazi piće kojeg želi izbrisati
+
+13.Klikom na gumb izbriši  pojavljuje se poruka " Je ste li sigurni da želite izbrisati zadano piće iz baze?" , klikom na da piće se briše iz baze. Klikom na ne postupak se poništava.
 
 ### 2.5.3.1 Iznimke
 

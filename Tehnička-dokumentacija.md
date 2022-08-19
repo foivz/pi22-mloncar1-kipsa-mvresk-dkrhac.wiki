@@ -458,8 +458,14 @@ Pretraživanje prema različitim kriterijima
 
 Atribut | Tip podataka | Obavezni podatak |
 ------ | ----- | ----------- |
-Korisničko_Ime | string | da | 
-Lozinka | string | da | 
+Naziv | string | da | 
+Količina | int | da | 
+Postotak alkohola | int | da | 
+Vrsta pića | enumeracija Vrsta | ne | 
+Proizvođač | string | da | 
+Opis | string | da | 
+Slika| string | da | 
+
 
 ### Registrirani korisnik
 

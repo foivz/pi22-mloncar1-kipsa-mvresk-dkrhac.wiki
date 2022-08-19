@@ -332,6 +332,8 @@ Korisnik se preusmjerava na određenu funkcionalnost , ako za tu funkcionalnost 
 
 ## 2.5.1 Naziv:
 
+Pregled pića u ponudi
+
 ## 2.5.2 Opis
 
 ## 2.5.3 Scenarij

@@ -308,7 +308,7 @@ Lozinka | string | da |
 
 ## 2.4.9 Ekrani
 
-# 2.5 Detaljna specifikacija registracije (Marko Vresk)
+# 2.5 Detaljna specifikacija pregleda pića (Marko Vresk)
 
 ## 2.5.1 Naziv:
 

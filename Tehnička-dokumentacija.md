@@ -280,13 +280,27 @@ Lozinka | string | da |
 
 ## 2.4.1 Naziv:
 
+Početna stranica
+
 ## 2.4.2 Opis
+
+Početna stranica predstavlja izbornik iz kojeg možemo pristupiti određenim funkcionalnostima ovisno o ulozi s kojom smo prijavljeni u sustav. Početna stranica osim izbornika omogućava i pregled recenzija korisnika usluga.
 
 ## 2.4.3 Scenarij
 
+1.Korisnik pristupa početnoj stranici
+
+2.Korisnik odabire neku funkcionalnost iz izbornika ili čita recenzije
+
+3.Ovisno o ulozi koja nam je dodijeljena aplikacija otvara zadanu stranicu za odabranu funkcionalnost
+
 ### 2.4.3.1 Iznimke
 
+1.Ukoliko korisnik želi pristupiti nekom dijelu aplikacije za koji nema dozvolu dobiva poruku pogreške.
+
 ### 2.4.3.2 Dijagrami
+
+Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat ćemo kako se odvija komunikacija između korisnika i aplikacije , odnosno koje sve metode i svojstva mora imati aplikacija da  bi se prijava odvila bez pogrešaka.
 
 ### 2.4.3.2.1 Dijagram slučajeva korištenja
 
@@ -300,11 +314,20 @@ Lozinka | string | da |
 
 ## 2.4.5 Poslovna pravila i Preduvjeti
 
+Korisnik mora biti prijavljen u sustav.
+
+Ovisno o ulozi s kojom je prijavljen ima pristup određenim dijelovima aplikacije.
+
 ## 2.4.6 Rezultirajuća stanja
+
+Korisnik se preusmjerava na određenu funkcionalnost , ako za tu funkcionalnost ima pravo pristupa.
 
 ## 2.4.7 Podatkovni skup
 
 ## 2.4.8 Poruke u aplikaciji
+
+1.Ukoliko korisnik želi pristupiti nekom dijelu aplikacije za koji nema dozvolu dobiva poruku " Nemate pravo pristupa ovom dijelu aplikacije jer nemate odgovarajuću ulogu!"
+
 
 ## 2.4.9 Ekrani
 

@@ -306,6 +306,8 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ### 2.4.3.2.1 Dijagram slučajeva korištenja
 
+Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve korisnike , dok one crte koje idu zasebno od administratora, vlasnika i zaposlenika prema slučajevima korištenja vrijede samo za tu vrstu korisnika.
+
 ![Use case pocetna stranica](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20pocetna%20stranica.png)
 
 ### 2.4.3.2.2 Dijagram aktivnosti
@@ -431,6 +433,8 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat ćemo kako se odvija komunikacija između korisnika i aplikacije , odnosno koje sve metode i svojstva mora imati aplikacija da  bi se prijava odvila bez pogrešaka.
 
 ### 2.5.3.2.1 Dijagram slučajeva korištenja
+
+Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve korisnike , dok one crte koje idu zasebno od administratora, vlasnika i zaposlenika prema slučajevima korištenja vrijede samo za tu vrstu korisnika.
 
 ![Use case pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20pregled%20pi%C4%87a.png)
 

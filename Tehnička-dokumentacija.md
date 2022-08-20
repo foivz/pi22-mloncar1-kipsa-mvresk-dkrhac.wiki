@@ -314,6 +314,8 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 
 ### 2.4.3.2.2 Dijagram aktivnosti
 
+![Dijagram aktivnosti pocetna stranica](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20pocetna%20stranica.png)
+
 ### 2.4.3.2.3 Dijagram slijeda
 
 ### 2.4.3.2.4 Dijagram klasa

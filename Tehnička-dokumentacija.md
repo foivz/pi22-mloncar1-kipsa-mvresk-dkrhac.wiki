@@ -306,7 +306,7 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ### 2.4.3.2.1 Dijagram slučajeva korištenja
 
-![Use case pocetna stranica](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Use%20case%20prijava.png)
+![Use case pocetna stranica](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20pocetna%20stranica.png)
 
 ### 2.4.3.2.2 Dijagram aktivnosti
 
@@ -432,7 +432,7 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ### 2.5.3.2.1 Dijagram slučajeva korištenja
 
-![Use case pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Use%20case%20prijava.png)
+![Use case pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20pregled%20pi%C4%87a.png)
 
 ### 2.5.3.2.2 Dijagram aktivnosti
 

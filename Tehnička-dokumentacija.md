@@ -440,7 +440,7 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve korisnike , dok one crte koje idu zasebno od administratora, vlasnika i zaposlenika prema slučajevima korištenja vrijede samo za tu vrstu korisnika.
 
-![Use case pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/use%20case%20pregled%20pi%C4%87a.png)
+![Use case pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Diagram%20aktivnosti%20po%C4%8Detna%20stranica.png)
 
 ### 2.5.3.2.2 Dijagram aktivnosti
 

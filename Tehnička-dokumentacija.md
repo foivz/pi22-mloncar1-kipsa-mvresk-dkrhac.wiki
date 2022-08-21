@@ -444,6 +444,8 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 
 ### 2.5.3.2.2 Dijagram aktivnosti
 
+![Dijagram aktivnosti Pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Diagram%20aktivnosti%20po%C4%8Detna%20stranica.png)
+
 ### 2.5.3.2.3 Dijagram slijeda
 
 ### 2.5.3.2.4 Dijagram klasa

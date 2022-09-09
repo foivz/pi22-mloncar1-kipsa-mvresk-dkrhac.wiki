@@ -169,9 +169,7 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ![Dijagram aktivnosti](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti-registracija.png)
 
-### 2.2.3.2.3 Dijagram slijeda
-
-### 2.2.3.2.4 Dijagram klasa
+### 2.2.3.2.3 Dijagram klasa
 
 ## 2.2.4 Model podataka
 
@@ -247,9 +245,7 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ![Dijagram aktivnosti prijava](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti%20prijava.png)
 
-### 2.3.3.2.3 Dijagram slijeda
-
-### 2.3.3.2.4 Dijagram klasa
+### 2.3.3.2.3 Dijagram klasa
 
 ## 2.3.4 Model podataka
 
@@ -316,9 +312,7 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 
 ![Dijagram aktivnosti pocetna stranica](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Diagram%20aktivnosti%20po%C4%8Detna%20stranica.png)
 
-### 2.4.3.2.3 Dijagram slijeda
-
-### 2.4.3.2.4 Dijagram klasa
+### 2.4.3.2.3 Dijagram klasa
 
 ## 2.4.4 Model podataka
 
@@ -446,9 +440,7 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 
 ![Dijagram aktivnosti Pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti%20Pregled%20pi%C4%87a.png)
 
-### 2.5.3.2.3 Dijagram slijeda
-
-### 2.5.3.2.4 Dijagram klasa
+### 2.5.3.2.3 Dijagram klasa
 
 ## 2.5.4 Model podataka
 

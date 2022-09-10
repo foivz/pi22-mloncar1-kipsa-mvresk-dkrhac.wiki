@@ -210,6 +210,8 @@ Ponovljena_Lozinka | string | da |
 3. Ukoliko korisnik unese nepostojeći grad dobiva poruku " Upisali ste nepostojeći grad!"
 
 ## 2.2.9 Ekrani
+![Registracija slika ekrana](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Registracija.png
+)
 
 # 2.3 Detaljna specifikacija prijave (Marko Vresk)
 
@@ -276,6 +278,20 @@ Lozinka | string | da |
 
 ## 2.3.9 Ekrani
 
+Prijava
+
+![Prijava](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Prijava1.png)
+
+Zaboravljena lozinka
+
+![Zaboravljena lozinka](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Zaboravljena%20lozinka.png)
+
+Unos nove lozinke
+
+![Unos nove lozinke](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Unos%20nove%20lozinke.png)
+
+
+
 # 2.4 Detaljna specifikacija početne stranice (Marko Vresk)
 
 ## 2.4.1 Naziv:
@@ -331,6 +347,9 @@ Korisnik se preusmjerava na određenu funkcionalnost , ako za tu funkcionalnost 
 1.Ukoliko korisnik želi pristupiti nekom dijelu aplikacije za koji nema dozvolu dobiva poruku " Nemate pravo pristupa ovom dijelu aplikacije jer nemate odgovarajuću ulogu!"
 
 ## 2.4.8 Ekrani
+
+![Početna stranica](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Po%C4%8Detna%20stranica.png)
+
 
 # 2.5 Detaljna specifikacija pregleda pića (Marko Vresk)
 
@@ -502,6 +521,16 @@ Slika| string | da |
 
 ## 2.5.9 Ekrani
 
+Pregled pića 
 
+![Pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Pregled%20pi%C4%87a.png)
+
+Ažuriranje pića
+
+![Ažuriranje pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/A%C5%BEuriraj%20pi%C4%87a.png)
+
+Dodavanje pića
+
+![Dodavanje pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dodavanje%20pi%C4%87a.png)
 
 

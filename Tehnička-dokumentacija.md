@@ -555,4 +555,19 @@ ERA model aplikacije se sastoji od 17 relacija. Prva relacija je korisnik. Ona s
 
 ![Era model](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Era%20model.png)
 
+# 3 Produkcijska i razvojna okolina
 
+## 3.1 Upute za instalaciju
+
+Nakon preuzimanja projekta sa Githuba u mapi "Software\Release" treba pokrenuti "setup".Nakon uspješne instalacije na desktopu se kreira ikona i program je spreman za korištenje
+
+## 3.2 Podaci za testiranje
+Korisničko ime | Lozinka | Uloga| E-mail(za testiranje zaboravljene lozinke)|
+------ | ----- | ----------- |-----------------------|
+Naziv | string | da | 
+Količina | int | da | 
+Postotak alkohola | int | da | 
+Vrsta pića | enumeracija Vrsta | ne | 
+Proizvođač | string | da | 
+Opis | string | da | 
+Slika| string | da | 

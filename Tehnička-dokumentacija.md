@@ -547,6 +547,8 @@ Dodavanje pića
 
 # 2.6 Dijagram klasa 
 
+![Dijagram klas](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/DijagramKlasa.png)
+
 # 2.7 ERA model
 
 ERA model aplikacije se sastoji od 17 relacija. Prva relacija je korisnik. Ona sadrži sve podatke koji su važni o korisniku i koji su potrebni za registraciju. Relacija korisnik je povezana s ulogom na temelju koje se određuju ovlasti koje ima korisnik. Osim s relacijom uloga korisnik je povezan i s relacijom recenzije koja sadrži sve potrebne informacije za recenziju, zatim s relacijom raspored_rada na temelju koje se određuje raspored rada i s relacijom račun koja sadrži sve informacije koje su potrebne za izdavanje računa. Zatim imamo relaciju piča koja sadrži sve informacije o pićima. Ona je povezana s relacijom proizvođač koji sadrži informacije o proizvođaču pića , zatim s tablicom količina_pića koja predstavlja relaciju za složenu vezu između relacija količina i pića . Osim navedenih tablica relacija pića je još povezana s relacijom vrsta pića i narudžba_dobavljača koja je opet relacija za vezu između dobavljača i pića. Narudžba_dobavljača je povezana s relacijom narudžba koja sadrži sve potrebne informacije za narudžbu. Narudžba je povezana s relacijom dobavljač koja sadrži sve važne informacije o dobavljaču . Obje relacije su povezane s relacijama grad i država koje sadrže gradove i države. Relacija narudžba je povezana s relacijom način_plačanja koji sadrži podatke o načinu plaćanja. Posljednja relacija je narudžba_kupca koja predstavlja relaciju za vezu više prema više za relaciju račun i pića-

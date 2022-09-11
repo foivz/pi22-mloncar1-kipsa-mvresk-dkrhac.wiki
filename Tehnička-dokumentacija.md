@@ -564,10 +564,10 @@ Nakon preuzimanja projekta sa Githuba u mapi "Software\Release" treba pokrenuti 
 ## 3.2 Podaci za testiranje
 Korisničko ime | Lozinka | Uloga| E-mail(za testiranje zaboravljene lozinke)|
 ------ | ----- | ----------- |-----------------------|
-Naziv | string | da | 
-Količina | int | da | 
-Postotak alkohola | int | da | 
-Vrsta pića | enumeracija Vrsta | ne | 
-Proizvođač | string | da | 
-Opis | string | da | 
-Slika| string | da | 
+lukalukic | Programskoi | Registrirani korisnik | - |
+ivanaivanic |registrirani korisnik | Registrirani korisnik | - |
+karlokarlovic | zaposlenik |Zaposlenik | -|
+majamajic | zaposlenik | Zaposlenik | -|
+josipjosipovic | vlasnik | Vlasnik | -|
+barbarabaric | administrator | Administrator | -|
+lukalukic| Programskoin | Registrirani korisnik | lukalukic999333666@gmail.com (lozinka je Programskoin)

@@ -38,8 +38,8 @@ F10 | Raspored rada |Mogućnost kreiranja rasporeda rada. Baza podataka sa svim 
 
 ## Tehnologije i oprema
 Microsoft Visual Studio za izradu same aplikacije i povezivanje s bazom podataka.
-MySQL Workbench - za izradu potrebnih baza podataka
-Draw.io -za izradu potrebnih dijagrama
+Microsoft SQL Server Managment Studio - za izradu potrebnih baza podataka
+Visual Paradigm -za izradu potrebnih dijagrama
 Microsoft Word - za pisanje dokumentacije
 
 ## Sadržaj

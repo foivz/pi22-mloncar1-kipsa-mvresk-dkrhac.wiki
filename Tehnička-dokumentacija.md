@@ -154,7 +154,8 @@ Registraciju može aktivirati korisnik koji nema napravljeni korisnički račun.
 
 1.Ukoliko se ponovljena lozinka ne podudara s lozinkom. U tom slučaju korisnik dobiva poruku o ne podudaranju lozinki.
 2. Ukoliko korisnik kod e-mail adrese ne stavi @ dobiva poruku upozorenja
-3. Ukoliko korisnik ne unese nepostojeći grad i adresu dobiva poruku upozorenja
+3. Ukoliko korisnik kreira korisničko ime koje ima premalo znakova
+4.Ukoliko broj telefona ima premalo ili previše znakova
 
 ### 2.2.3.2 Dijagrami
 
@@ -195,9 +196,9 @@ Atribut | Tip podataka | Obavezni podatak |
 Ime | string | da | 
 Prezime | string | da | 
 E-mail | string | da | 
-Broj_Mobitela | string | da | 
+Broj_Mobitela | int | da | 
 Adresa | string | da | 
-Spol | bool | da | 
+Spol | string | da | 
 Korisničko_Ime | string | da | 
 Lozinka | string | da | 
 Ponovljena_Lozinka | string | da | 
@@ -208,9 +209,10 @@ Ponovljena_Lozinka | string | da |
 
 1. Ukoliko su unesena i ponovljena lozinka različite korisnik dobiva poruku " Lozinka i ponovljena lozinka nisu identične !".
 
-2. Ukoliko korisnik zaboravi staviti @ u e-mail adresu dobiva poruku " Neispravni e-mail!"
+2. Ukoliko korisnik zaboravi staviti @ u e-mail adresu dobiva poruku " Pogrešan format e-maila.E-mail mora biti formata korisničkoime@nazivdomene.ekstenzija!!!"
 
-3. Ukoliko korisnik unese nepostojeći grad dobiva poruku " Upisali ste nepostojeći grad!"
+3. Ukoliko korisnik unese korisničko ime s premalo znakova " Neispravan unos.Korisničko ime mora biti najmanje 5 znakova!!!"
+4.Ukoliko korisnik unese premali ili preveliki broj znamenki kod registracije "Neispravan broj mobitela.Broj mobitela mora sadržavati između 10 i 11 znamenki!!!"
 
 ## 2.2.9 Ekrani
 ![Registracija slika ekrana](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Registracija.png
@@ -312,7 +314,7 @@ Početna stranica predstavlja izbornik iz kojeg možemo pristupiti određenim fu
 
 1.Korisnik pristupa početnoj stranici
 
-2.Korisnik odabire neku funkcionalnost iz izbornika ili čita recenzije
+2.Korisnik odabire neku funkcionalnost iz izbornika 
 
 3.Ovisno o ulozi koja nam je dodijeljena aplikacija otvara zadanu stranicu za odabranu funkcionalnost
 
@@ -378,7 +380,7 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 2.Korisnik odabire iz padajućeg izbornika kategoriju po kojoj želi prikazati podatke o piću
 
-3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis i sliku
+3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis 
 
 4,Korisnik može pretraživati neki određen naziv ili kliknuti na sljedeće piće u bazi pića 
 
@@ -388,7 +390,7 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 2.Korisnik odabire iz padajućeg izbornika kategoriju po kojoj želi prikazati podatke o piću
 
-3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis i sliku
+3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis 
 
 4,Korisnik može pretraživati neki određen naziv ili kliknuti na sljedeće piće u bazi pića 
 
@@ -406,7 +408,7 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 2.Korisnik odabire iz padajućeg izbornika kategoriju po kojoj želi prikazati podatke o piću
 
-3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis i sliku
+3.Sustav prikazuje sva pića koja zadovoljavaju kategoriju , njihov detaljan opis 
 
 4,Korisnik može pretraživati neki određen naziv ili kliknuti na sljedeće piće u bazi pića 
 
@@ -426,7 +428,7 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 12.Korisnik odabire onaj redak u kojem se nalazi piće kojeg želi izbrisati
 
-13.Klikom na gumb izbriši  pojavljuje se poruka " Je ste li sigurni da želite izbrisati zadano piće iz baze?" , klikom na da piće se briše iz baze. Klikom na ne postupak se poništava.
+13.Klikom na gumb izbriši  piće se briše.
 
 ### 2.5.3.1 Iznimke
 
@@ -434,7 +436,6 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 1.Ukoliko korisnik klikne na ažuriraj, obriši ili dodaj dobiva odgovarajuću poruku.
 
-2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku upozorenja.
 
 ### Vlasnik ili zaposlenik
 
@@ -442,15 +443,11 @@ Pregled pića o ponudi sadrži sve važne informacije o nekom piću koje je u po
 
 2.Ukoliko korisnik kod ažuriranja podataka o piću ostavi neko obavezno polje prazno dobiva poruku upozorenja.
 
-3.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku upozorenja.
-
 4.Ukoliko korisnik ažurira  piće koje već postoji (promijeni u naziv koji već postoji) dobiva poruku upozorenja
 
 ### Administrator
 
 1.Ukoliko korisnik kod ažuriranja¸ ili dodavanja podataka o piću ostavi neko obavezno polje prazno dobiva poruku upozorenja.
-
-2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku upozorenja.
 
 3.Ukoliko korisnik unese ili ažurira piće koje već postoji dobiva poruku upozorenja.
 
@@ -503,14 +500,10 @@ Postotak alkohola | int | da |
 Vrsta pića | enumeracija Vrsta | ne | 
 Proizvođač | string | da | 
 Opis | string | da | 
-Slika| string | da | 
-
 
 ### Registrirani korisnik
 
 1.Ukoliko korisnik klikne na ažuriraj, obriši ili dodaj dobiva poruku "Nemate ovlasti da izvršite ove operacije!.
-
-2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku "Ne postoji piće s navedenim karakteristikama ili nazivom!".
 
 ### Vlasnik ili zaposlenik
 
@@ -518,15 +511,11 @@ Slika| string | da |
 
 2.Ukoliko korisnik kod ažuriranja podataka o piću ostavi neko obavezno polje prazno dobiva poruku "Niste popunili sva obavezna polja!".
 
-3.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku "Ne postoji piće s navedenim karakteristikama ili nazivom!".
-
-4.Ukoliko korisnik ažurira  piće koje već postoji (promijeni u naziv koji već postoji) dobiva poruku upozorenja "Piće s ovim karakteristikama i nazivom već postoji!".
+3.Ukoliko korisnik ažurira  piće koje već postoji (promijeni u naziv koji već postoji) dobiva poruku upozorenja "Piće s ovim karakteristikama i nazivom već postoji!".
 
 ### Administrator
 
 1.Ukoliko korisnik kod ažuriranja¸ ili dodavanja podataka o piću ostavi neko obavezno polje prazno dobiva poruku "Niste popunili sva obavezna polja!".
-
-2.Ukoliko korisnik kod pretraživanja unese nepostojeći naziv dobiva poruku "Ne postoji piće s navedenim karakteristikama ili nazivom!".
 
 3.Ukoliko korisnik unese ili ažurira piće koje već postoji dobiva poruku "Piće s ovim karakteristikama i nazivom već postoji!".
 

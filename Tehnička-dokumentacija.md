@@ -173,6 +173,8 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ## 2.2.4 Model podataka
 
+Model podataka za registraciju ima dvije relacije. To su korisnik i uloga. U relaciju korisnik se spremaju podaci koje je korisnik unio kod registracije (ako je uspješno izvršena). Korisniku se automatski dodjeljuje Uloga_Id=1 (Registrirani korisnik) , zbog toga nam je potrebna relacija uloga.
+
 ## 2.2.5 Poslovna pravila i preduvjeti 
 
 Korisnik nema izrađeni korisnički račun i nije prijavljen u sustav
@@ -250,6 +252,8 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 ### 2.3.3.2.3 Dijagram klasa
 
 ## 2.3.4 Model podataka
+
+Model podataka za prijavu sastoji se od dvije relacije. To su relacija korisnik i uloga. Da bi provjerili ispravnost unesenih podataka tijekom prijava potrebna nam je relacija korisnik koja sadrži potrebne podatke za validaciju (lozinku i korisničko ime).Relacija korisnik je povezana s relacijom uloga .Relacija uloga nam je važna jer na temelju te uloge se korisniku dodjeljuju prava pristupa ovisno o njegovoj ulozi.
 
 ## 2.3.5 Poslovna pravila i Preduvjeti
 
@@ -331,6 +335,8 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 ### 2.4.3.2.3 Dijagram klasa
 
 ## 2.4.4 Model podataka
+
+Model podataka za početnu stranicu sastoji se od svih 17 tablica jer početna stranica predstavlja čvorište operacija. Cijeli model podataka će biti objašnjen kasnije.
 
 ## 2.4.5 Poslovna pravila i Preduvjeti
 
@@ -463,6 +469,8 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 
 ## 2.5.4 Model podataka
 
+Model podataka za pregled pića sastoji se od 8 relacija. Prva relacija je korisnik ona nam je potrebna za povezivanje s ulogom. Na temelju relacije uloga korisniku se omogućuje ili zabranjuje pristup operacijama dodavanja, brisanja i ažuriranja. Korisnik je povezan s relacijom pića preko relacija račun i narudžba kupca. Relacija pića nam je potrebna jer sadrži sve važne podatke o piću koji de prikazuju u formi. Ona je povezana s relacijom vrsta_pića koja sadrži naziv vrste pića, zatim je povezana s tablicom količina_pića koje predstavlja relaciju za vezu više prema više između tablica pića i količina(Jedno piće može dolaziti u više različitih količina(0.5l,1l,2l...) dok više različitih količina se može odnositi na više različitih pića).
+
 ## 2.5.5 Poslovna pravila i Preduvjeti
 
 Korisnik mora biti prijavljen kao administrator da bi mogao ažurirati, dodavati i brisati pića
@@ -533,4 +541,5 @@ Dodavanje pića
 
 ![Dodavanje pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dodavanje%20pi%C4%87a.png)
 
+#2.6 ERA model
 

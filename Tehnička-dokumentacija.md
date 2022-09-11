@@ -169,8 +169,6 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 
 ![Dijagram aktivnosti](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti-registracija.png)
 
-### 2.2.3.2.3 Dijagram klasa
-
 ## 2.2.4 Model podataka
 
 Model podataka za registraciju ima dvije relacije. To su korisnik i uloga. U relaciju korisnik se spremaju podaci koje je korisnik unio kod registracije (ako je uspješno izvršena). Korisniku se automatski dodjeljuje Uloga_Id=1 (Registrirani korisnik) , zbog toga nam je potrebna relacija uloga.
@@ -251,8 +249,6 @@ Pomoću dijagrama slučajeva korištenja , aktivnost , slijeda i klasa prikazat 
 ### 2.3.3.2.2 Dijagram aktivnosti
 
 ![Dijagram aktivnosti prijava](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti%20prijava.png)
-
-### 2.3.3.2.3 Dijagram klasa
 
 ## 2.3.4 Model podataka
 
@@ -337,8 +333,6 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 ### 2.4.3.2.2 Dijagram aktivnosti
 
 ![Dijagram aktivnosti pocetna stranica](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Diagram%20aktivnosti%20po%C4%8Detna%20stranica.png)
-
-### 2.4.3.2.3 Dijagram klasa
 
 ## 2.4.4 Model podataka
 
@@ -474,8 +468,6 @@ Crte koje idu iz korisnika prema slučajevima korištenja su jednake za sve kori
 
 ![Dijagram aktivnosti Pregled pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dijagram%20aktivnosti%20Pregled%20pi%C4%87a.png)
 
-### 2.5.3.2.3 Dijagram klasa
-
 ## 2.5.4 Model podataka
 
 Model podataka za pregled pića sastoji se od 8 relacija. Prva relacija je korisnik ona nam je potrebna za povezivanje s ulogom. Na temelju relacije uloga korisniku se omogućuje ili zabranjuje pristup operacijama dodavanja, brisanja i ažuriranja. Korisnik je povezan s relacijom pića preko relacija račun i narudžba kupca. Relacija pića nam je potrebna jer sadrži sve važne podatke o piću koji de prikazuju u formi. Ona je povezana s relacijom vrsta_pića koja sadrži naziv vrste pića, zatim je povezana s tablicom količina_pića koje predstavlja relaciju za vezu više prema više između tablica pića i količina(Jedno piće može dolaziti u više različitih količina(0.5l,1l,2l...) dok više različitih količina se može odnositi na više različitih pića).
@@ -553,7 +545,9 @@ Dodavanje pića
 
 ![Dodavanje pića](https://raw.githubusercontent.com/foivz/pi22-mloncar1-kipsa-mvresk-dkrhac/master/Documentation/Dodavanje%20pi%C4%87a.png)
 
-# 2.6 ERA model
+# 2.6 Dijagram klasa 
+
+# 2.7 ERA model
 
 ERA model aplikacije se sastoji od 17 relacija. Prva relacija je korisnik. Ona sadrži sve podatke koji su važni o korisniku i koji su potrebni za registraciju. Relacija korisnik je povezana s ulogom na temelju koje se određuju ovlasti koje ima korisnik. Osim s relacijom uloga korisnik je povezan i s relacijom recenzije koja sadrži sve potrebne informacije za recenziju, zatim s relacijom raspored_rada na temelju koje se određuje raspored rada i s relacijom račun koja sadrži sve informacije koje su potrebne za izdavanje računa. Zatim imamo relaciju piča koja sadrži sve informacije o pićima. Ona je povezana s relacijom proizvođač koji sadrži informacije o proizvođaču pića , zatim s tablicom količina_pića koja predstavlja relaciju za složenu vezu između relacija količina i pića . Osim navedenih tablica relacija pića je još povezana s relacijom vrsta pića i narudžba_dobavljača koja je opet relacija za vezu između dobavljača i pića. Narudžba_dobavljača je povezana s relacijom narudžba koja sadrži sve potrebne informacije za narudžbu. Narudžba je povezana s relacijom dobavljač koja sadrži sve važne informacije o dobavljaču . Obje relacije su povezane s relacijama grad i država koje sadrže gradove i države. Relacija narudžba je povezana s relacijom način_plačanja koji sadrži podatke o načinu plaćanja. Posljednja relacija je narudžba_kupca koja predstavlja relaciju za vezu više prema više za relaciju račun i pića-
 
